@@ -61,7 +61,9 @@ If Node.js 22 or later is installed, `node --test tests/frontend.test.cjs` check
 
 The deployable files are in `artifacts/site/wwwroot/`. Serve this directory over HTTP rather than opening `index.html` as a local file. The script changes the **published** base URL and creates `.nojekyll`; it does not deploy, push, enable Pages, or change the source base URL. This app has no client-side routes requiring a Pages 404 workaround.
 
-The [Pages workflow](.github/workflows/pages.yml) checks the calculations and UI controller, publishes the static app with the configured Pages base path, and deploys it after successful checks. It runs on pushes to `wasm-version` and `main`, and can also be dispatched manually once the workflow exists on the default branch. In repository **Settings → Pages**, the publishing source must be **GitHub Actions**. Deployment uses the `github-pages` environment; allow these branches there if branch restrictions are configured.
+The repository has two branches: **`main`** contains source code, and **`gh-pages`** contains the generated static site. Edit `main`; do not edit `gh-pages` manually.
+
+The [Pages workflow](.github/workflows/pages.yml) runs on pushes to `main` and can also be dispatched manually. It checks calculations and the UI controller, builds with the configured Pages base path, updates `gh-pages`, and deploys the same files through GitHub's official Pages action. In repository **Settings → Pages**, the publishing source remains **GitHub Actions**. The generated branch is the published-file history, while the action performs deployment; this requires no stored personal access token. The `github-pages` environment must allow deployments from `main`.
 
 Publishing is deliberately untrimmed to retain the legacy engine's `DataTable` behavior and JSON serialization. This increases the initial download; AOT and trimming can be investigated separately after browser validation. The interface uses system fonts and local styles, with no external font or UI-library requests.
 
