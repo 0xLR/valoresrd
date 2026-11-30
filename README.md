@@ -50,7 +50,7 @@ The checks run the same C# adapter against all 70 bonds and all three calculatio
 
 If Node.js 22 or later is installed, `node --test tests/frontend.test.cjs` checks UI state transitions, denomination steps, C# call parameters, error recovery, and CSV export using a small DOM test double. It does not verify visual layout or native browser behavior.
 
-### Static publish and later GitHub Pages deployment
+### Static publish and GitHub Pages deployment
 
 ```powershell
 # Preview at a domain root:
@@ -59,7 +59,9 @@ If Node.js 22 or later is installed, `node --test tests/frontend.test.cjs` check
 ./tools/Publish-Static.ps1 -BasePath /valoresrd/
 ```
 
-The deployable files are in `artifacts/site/wwwroot/`. Serve this directory over HTTP rather than opening `index.html` as a local file. The script changes the **published** base URL and creates `.nojekyll`; it does not deploy, push, enable Pages, or change the source base URL. This app has no client-side routes requiring a Pages 404 workaround. GitHub Pages setup is deferred until the local browser version has been reviewed.
+The deployable files are in `artifacts/site/wwwroot/`. Serve this directory over HTTP rather than opening `index.html` as a local file. The script changes the **published** base URL and creates `.nojekyll`; it does not deploy, push, enable Pages, or change the source base URL. This app has no client-side routes requiring a Pages 404 workaround.
+
+The [Pages workflow](.github/workflows/pages.yml) checks the calculations and UI controller, publishes the static app with the configured Pages base path, and deploys it after successful checks. It runs on pushes to `wasm-version` and `main`, and can also be dispatched manually once the workflow exists on the default branch. In repository **Settings → Pages**, the publishing source must be **GitHub Actions**. Deployment uses the `github-pages` environment; allow these branches there if branch restrictions are configured.
 
 Publishing is deliberately untrimmed to retain the legacy engine's `DataTable` behavior and JSON serialization. This increases the initial download; AOT and trimming can be investigated separately after browser validation. The interface uses system fonts and local styles, with no external font or UI-library requests.
 
