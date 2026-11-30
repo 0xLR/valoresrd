@@ -2,11 +2,11 @@
 
 ValoresRD is a C# calculator for bonds issued in the Dominican Republic. Originally built around 2018, it was designed to give trading firms an affordable alternative to subscribing to Bloomberg Terminal solely to compute valuations of securities in their portfolios. It calculates prices, yields, accrued interest, and payment cash flows for supported bond conventions.
 
-The original application used ASP.NET Web API on .NET Framework 4.6.1, SQL Server, and a separately hosted PHP frontend. This restored edition is a standalone **Blazor WebAssembly** app: the C# calculator runs in the browser and reads a static JSON bond catalog. No valuation API or database is required. The redesigned Spanish-language interface keeps the original three calculation modes and complete results, with a responsive instrument panel, bond summary, valuation highlights, and exportable payment tables. A small JavaScript bridge calls the C# adapter directly. Original analytics and obsolete remote API calls are omitted. The historical calculation engine is unchanged, with its limitations documented below.
+The original application used ASP.NET Web API on .NET Framework 4.6.1, SQL Server, and a separately hosted PHP frontend. This restored edition is a standalone **Blazor WebAssembly** app: the C# calculator runs in the browser and reads a static JSON bond catalog. No valuation API or database is required. The redesigned Spanish-language interface keeps the original three calculation modes and complete results, with a responsive instrument panel, bond summary, valuation highlights, and exportable payment tables. A small JavaScript bridge calls the C# adapter directly. The original calculation engine remains unchanged for archival regression checks; newer BCRD records use a separate, reference-tested implementation described below.
 
 ## Original interface screenshots
 
-These screenshots document the restored legacy interface before its visual redesign. The current interface uses the same calculation engine and data.
+These screenshots document the restored legacy interface before its visual redesign and newer catalog. The current interface and active data differ.
 
 Select a Dominican bond, settlement date, nominal amount, and calculation input.
 
@@ -46,7 +46,7 @@ The helper uses that local SDK when present, otherwise the installed .NET 10 SDK
 ./tools/Test-Smoke.ps1 -BaseUrl http://localhost:8080
 ```
 
-The checks run the same C# adapter against all 70 bonds and all three calculation modes under English and Spanish cultures. They verify round trips, payment tables, invalid inputs, a recorded pre-WASM result, and the engine's source fingerprint. These .NET checks do not replace testing the page in an actual browser. In the browser, try both issuers and all three modes; after initial loading, calculations should make no API requests. `CalcBond.cs` remains unchanged, including its known numerical limitations.
+The checks compare current calculations with 45 saved BCRD yield-to-price examples and five price-to-yield examples, then exercise all 224 eligible regular records in all three modes and in their final coupon period under English and Spanish cultures. Eleven records with inconsistent terms or irregular dates must be rejected. Archived checks still cover the 70 legacy bonds, their recorded output, and the unchanged `CalcBond.cs` fingerprint. These checks do not replace browser testing or verification of an issue's contractual terms. The application makes no live calculation API requests.
 
 If Node.js 22 or later is installed, `node --test tests/frontend.test.cjs` checks UI state transitions, denomination steps, C# call parameters, error recovery, and CSV export using a small DOM test double. It does not verify visual layout or native browser behavior.
 
@@ -77,16 +77,84 @@ docker compose up --build
 
 Open http://localhost:8080. The container builds the WebAssembly app with .NET 10 and serves the published static files using unprivileged Nginx; there is no running C# backend. Alternatively, open this folder in VS Code with Dev Containers, choose **Reopen in Container**, and run the local command above. The dev container forwards port 8080. Docker execution has not been verified in this environment.
 
-## Historical data and compatibility
+## Current catalog and methodology verification
 
-The catalog contains 49 Banco Central and 21 Hacienda bonds in `src/ValoresRD/wwwroot/data/bonds.json`. To regenerate it from the original BondImporter XML exports, use `./tools/Import-Bonds.ps1 -SourceDirectory '/path/to/BondImporter'`. Reload the browser after importing.
+The active file is [`newer_bonds.json`](src/ValoresRD/wwwroot/data/newer_bonds.json), normalized from the user-supplied export of the [BCRD calculator](https://www.bancentral.gov.do/a/titulos-valores-actual-actual-icma). It contains **235 records**, including corporate and sovereign instruments as well as Banco Central notes. The original API response is retained in [`data/bcrd-source.json`](data/bcrd-source.json). Regenerate the normalized file with `./tools/Import-NewerBonds.ps1` and reload the page.
 
-The frontend starts with a historical settlement date and adjusts it for the selected bond. Calculator inputs must fall strictly between issue and maturity; nominal amounts must be positive denomination multiples. Yield input is expressed as a percentage and currently limited to `(0, 100]`. Price input is a percentage; transaction value is a currency amount.
+| Source methodology | Records | Implementation |
+| --- | ---: | --- |
+| ICMA | 21 | Equal coupons, actual coupon-period fraction |
+| Actual/Actual | 32 | Variable coupons and BCRD calendar denominator; Hacienda price rounding |
+| Actual/365 | 140 | 365-day coupon denominator; separate BCRD accrual convention |
+| Actual/360 | 16 | 360-day coupon denominator; separate BCRD accrual convention |
+| ISMA-30-360 | 26 | Equal coupons, 30/360 accrual and discount fraction |
 
-These are historical demonstration data, not current market prices or financial advice. Calculations have not been independently certified. Extreme price or transaction-value inputs can exceed the legacy solver's numerical capabilities.
+Source IDs, not ISINs, identify records: two pairs have repeated ISINs, including one pair with distinct mnemonic codes. All records are preserved, issuer capitalization is normalized, and duplicate-ISIN options include their source ID. The Título dropdown shows mnemonic, maturity date, and coupon rate. The default issuer is BCRD; the UI prefers an unexpired regular record and today's settlement date, clamped to the selected issue's valid date range.
 
+**Missing terms are not inferred.** The export has no currency, contractual denomination, amortization schedule, call schedule, or floating-rate reset terms. Currency is displayed as unspecified (`u.m.`, monetary units). The computational increment of 1 is not a claimed minimum investment. Calculations assume a constant stated coupon and full principal repayment at maturity. A regular date pattern does not establish that a real security is a bullet bond; verify the prospectus before using a valuation.
 
-## Calculation formulas
+Seven records have non-regular issue/maturity dates: IDs **493, 597, 642, 643, 663, 724, and 725**. Four more (**662, 680, 681, 682**) have stated terms that conflict with otherwise regular dates, making eleven withheld records in total. They remain selectable for reference but valuation is disabled until a contractual coupon schedule is supplied. In particular, BCRD's captured response for REMIX record 663 and PARVAL record 662 contain payments after maturity and negative final coupons. This anomalous output is retained in the fixtures as a counterexample, not reproduced as a valid pricing method.
+
+Inputs must be strictly after issue and before maturity. Direct yield input is a percentage in `(0, 100]`; price input is a percentage and transaction value is an amount in the same unspecified monetary units as nominal. Unlike the public BCRD form, this app does not reject weekends or validate market holidays. Dates and amounts should be checked independently.
+
+### Comparison evidence and limits
+
+On November 30, 2026, synthetic requests were submitted to the calculation endpoint used by [the Bank's embedded calculator](https://www.bancentral.gov.do/a/titulos-valores-actual-actual-icma-iframe): `POST /Home/CalculateActualActual`. No live service is used by this app or by normal tests.
+
+- [`bcrd-reference.json`](tests/fixtures/bcrd-reference.json) contains 48 complete responses: 45 supported examples, two irregular REMIX counterexamples, and one inconsistent-term PARVAL counterexample. Cases cover all five methodologies, monthly/quarterly/semiannual frequencies, odd coupon counts, leap day, year boundaries, month-end dates, two yields (10% and 7.25%), and two nominal amounts (100,000 and 123,456).
+- [`bcrd-inverse-reference.json`](tests/fixtures/bcrd-inverse-reference.json) contains five official clean-price-to-yield results, one per methodology.
+- Tests require clean-price agreement within **0.0000001 percentage point**, accrued interest within **0.00501 monetary unit**, transaction value within **0.01**, and grouped payment/PV rows within **0.011** to account for independently rounded coupon and principal rows. Coupon dates must match. Inverse yields must agree within **0.00001 percentage point**.
+- `./tools/Refresh-BcrdReferences.ps1` explicitly refreshes the forward snapshots. Review changes rather than automatically accepting altered expectations.
+
+This is reproducible agreement with selected public-calculator outputs, not independent certification of financial correctness, endorsement by BCRD, or verification of every security's terms. BCRD's own calculator provides its data for reference and disclaims responsibility for its accuracy and use. Duration is computed locally; the referenced BCRD response does not supply a duration to compare.
+
+### Differences from the original engine
+
+[`CatalogCalculator.cs`](src/ValoresRD/CatalogCalculator.cs) handles the new catalog separately. [`CalcBond.cs`](src/ValoresRD/CalcBond.cs) is unchanged, and the former catalog lives only in [`legacy-bonds.json`](tests/fixtures/legacy-bonds.json). The XML importer now regenerates that archived fixture rather than the live catalog.
+
+| Area | Legacy behavior | Current catalog path |
+| --- | --- | --- |
+| ICMA schedules | Annual-base pairing can index past an odd coupon count | Explicit regular schedule, including 2½-year notes |
+| Actual/360 | No complete branch | Coupon and accrual formulas tested against BCRD outputs |
+| Actual/Actual | First-period exceptions and February boundary rules differ | BCRD-comparison calendar rule and explicit Hacienda rounding |
+| Fixed-basis accrual | Same 365-day denominator for coupons and accrued interest | Distinguishes coupon basis from BCRD's leap-year accrual basis |
+| ISMA-30-360 | Requires `FirstPayment`, not supplied by the former adapter | Builds verified regular schedules from issue and maturity |
+| Yield inversion | Mismatched derivative and no reliable convergence status | Bracketed bisection with a residual check |
+| Irregular dates | Attempts a heuristic schedule | Blocks valuation pending contractual dates |
+| Duration | Historical non-standard formula | Present-value-weighted coupon-period time in years |
+
+### Current catalog equations
+
+Let $N$ be nominal, $c$ the decimal annual coupon, $y$ the decimal nominal annual yield, $m$ payments per year, $d_i$ actual days in coupon period $i$, and $a$ days since the previous coupon at settlement. Regular dates are generated from issue in $12/m$-month steps; maturity must align exactly. Coupons are $C_i$ and remaining flows are $F_i=C_i+N$ at maturity, otherwise $F_i=C_i$.
+
+For the BCRD calendar denominator $B_i$, the implementation uses 366 when the payment is after February 28 in a leap year, or is on/before February 28 and its six-month lookback falls in a leap year; otherwise 365. This fixed six-month lookback is observed compatibility behavior, not a universal Actual/Actual definition.
+
+| Method | Coupon amount | Accrued interest $A$ | Remaining coupon fraction $w$ |
+| --- | --- | --- | --- |
+| ICMA | $Nc/m$ | $Nc\,a/(m d_k)$ | $(d_k-a)/d_k$ |
+| Actual/Actual | $Nc\,d_i/B_i$ | $Nc\,a/B_k$ | $(d_k-a)/d_k$ |
+| Actual/365 | $Nc\,d_i/365$ | $Nc\,a/(365+\ell)$ | $(d_k-a)/d_k$ |
+| Actual/360 | $Nc\,d_i/360$ | $Nc\,a/(360+\ell)$ | $(d_k-a)/d_k$ |
+| ISMA-30-360 | $Nc/m$ | $Nc\,D_{360}/360$ | $1-D_{360}/(360/m)$ |
+
+Here $\ell=1$ in a leap settlement year, except in the issue year when issue is after February 28; otherwise $\ell=0$. **The fixed-basis leap adjustment belongs to the observed BCRD accrual convention; it does not change the fixed coupon denominator.** $D_{360}$ uses the start day capped at 30, and caps an end day of 31 only when the adjusted start day is 30. It does not automatically change February's last day to 30.
+
+With $n$ remaining coupons and $z=1+y/m$, pricing and duration are
+
+$$
+V(y)=\sum_{j=0}^{n-1}\frac{F_{k+j}}{z^{j+w}},\qquad
+p_c=\frac{V-A}{N},\qquad p_d=\frac{V}{N}.
+$$
+
+$$
+D_M=\frac{1}{V}\sum_{j=0}^{n-1}\frac{j+w}{m}\frac{F_{k+j}}{z^{j+w}}.
+$$
+
+For Hacienda Actual/Actual records, the clean-price ratio is rounded to six decimal places (four decimal places in percentage units), and the transaction amount is reconstructed from that price and unrounded accrued interest. Other methods retain calculation precision and round only the displayed amounts. BCRD lists principal separately; our payment table combines it with the last coupon. Hacienda's reported first discounted coupon is net of accrued interest; comparison tests reconcile that presentation before comparing rows.
+
+To invert a clean price, solve $V(y)=Np_c+A$; to invert a transaction amount, solve $V(y)=V_{\text{input}}$. Bisection brackets the monotone positive-cash-flow function and rejects results that fail its residual tolerance. An inverse result may be negative even though direct yield input is restricted to positive values.
+
+## Legacy calculation formulas
 
 These equations describe the implementation in [`CalcBond.cs`](src/ValoresRD/CalcBond.cs), including its historical conventions and limitations. They are not a certification of market-standard valuation. GitHub renders the mathematical notation below.
 
@@ -111,7 +179,7 @@ These equations describe the implementation in [`CalcBond.cs`](src/ValoresRD/Cal
 | $p_c,p_d$ | Clean and dirty prices as ratios of nominal; multiply by 100 to display percentages |
 | $\mathrm{round}_q(x)$ | .NET `Math.Round(x, q)`, using midpoint-to-even rounding |
 
-The issuer's name does not select a unique formula: `CalculationMethod` does. The current catalog has 14 Banco Central bonds using method 1, 28 using method 2, seven using method 5, and 21 Hacienda bonds stored as method 3 and adapted to method 4. The retained MHUSD, HAINA, DOMINICANPOWER, and REMIX models are not entries in this catalog. Their methods and repayment terms must come from their issue records; they cannot be inferred from the issuer alone.
+The issuer's name does not select a unique formula: `CalculationMethod` does. The archived 70-bond catalog has 14 Banco Central bonds using method 1, 28 using method 2, seven using method 5, and 21 Hacienda bonds stored as method 3 and adapted to method 4. The retained MHUSD, HAINA, DOMINICANPOWER, and REMIX models are not entries in this catalog. Their methods and repayment terms must come from their issue records; they cannot be inferred from the issuer alone.
 
 | Method | Engine convention | Coupon $C_i$ | Annual denominator $B_i$ |
 | --- | --- | --- | --- |
@@ -282,7 +350,9 @@ This is not the standard present-value-weighted time-to-payment definition of Ma
 ```text
 src/ValoresRD/           Blazor WebAssembly bootstrap, C# adapter, original engine and models
 src/ValoresRD/wwwroot/   Original static frontend and WebAssembly startup
-src/ValoresRD/wwwroot/data/ Historical JSON catalog
+src/ValoresRD/wwwroot/data/ Active normalized BCRD catalog
+data/                   Original supplied BCRD export
+tests/fixtures/         Official reference snapshots and archived legacy catalog
 tests/ValoresRD.Checks/  C# integration and regression checks
 tools/                  Local preview, static publish, XML import, and checks
 .devcontainer/          Linux development environment

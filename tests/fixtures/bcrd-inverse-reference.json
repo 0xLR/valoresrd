@@ -1,0 +1,37 @@
+[
+  {
+    "SourceId": 714,
+    "Settlement": "2025-05-16",
+    "Nominal": 100000,
+    "CleanPricePercent": "106.32786443",
+    "ExpectedYieldPercent": "10.000000"
+  },
+  {
+    "SourceId": 575,
+    "Settlement": "2019-09-30",
+    "Nominal": 100000,
+    "CleanPricePercent": "104.24021853",
+    "ExpectedYieldPercent": "10.000000"
+  },
+  {
+    "SourceId": 488,
+    "Settlement": "2016-06-06",
+    "Nominal": 100000,
+    "CleanPricePercent": "106.37370000",
+    "ExpectedYieldPercent": "9.999997"
+  },
+  {
+    "SourceId": 673,
+    "Settlement": "2024-02-19",
+    "Nominal": 100000,
+    "CleanPricePercent": "96.84201638",
+    "ExpectedYieldPercent": "10.000000"
+  },
+  {
+    "SourceId": 596,
+    "Settlement": "2019-07-08",
+    "Nominal": 100000,
+    "CleanPricePercent": "98.75630131",
+    "ExpectedYieldPercent": "10.000000"
+  }
+]

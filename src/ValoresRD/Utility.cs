@@ -20,6 +20,10 @@ public static class Utility
 public sealed class CatalogBond
 {
     public string Id { get; set; }
+    public int? SourceId { get; set; }
+    public double? SourceTermYears { get; set; }
     public string Issuer { get; set; }
+    public string Methodology { get; set; }
+    public string UnsupportedReason { get; set; }
     public Bond Bond { get; set; }
 }

@@ -52,7 +52,7 @@
           </fieldset>
           <p id="status" class="form-status" role="status" aria-live="polite"></p>
         </form>
-        <div class="panel-footnote">Catálogo histórico. Los precios se calculan para la fecha seleccionada.</div>
+        <div class="panel-footnote">Catálogo de referencia del BCRD. Los precios se calculan para la fecha seleccionada.</div>
       </section>
 
       <div class="valuation-column">
@@ -60,6 +60,7 @@
           <div class="bond-sheet-top"><span class="eyebrow" id="bondIssuer">Ficha del instrumento</span><span class="currency-label" id="bondCurrency">—</span></div>
           <h2 id="bondHeading">Selecciona un bono</h2>
           <p id="bondDescription" class="bond-description">Consulta sus condiciones y calcula una valoración.</p>
+          <p id="bondNotice" class="field-help"></p>
           <dl class="bond-facts">
             <div><dt>Tasa cupón</dt><dd id="bondCoupon">—</dd></div>
             <div><dt>Emisión</dt><dd id="bondIssue">—</dd></div>
@@ -94,15 +95,15 @@
         </section>
       </div>
     </div>
-    <p class="historical-note"><strong>Una herramienta, un archivo histórico.</strong> Este proyecto conserva las convenciones del motor original. No representa cotizaciones actuales ni asesoría financiera.</p>
+    <p class="historical-note"><strong>Una herramienta de referencia.</strong> Las metodologías del catálogo se comparan con ejemplos del calculador BCRD. No son cotizaciones de mercado ni una verificación de todos los términos contractuales.</p>
   </main>
   <footer class="site-footer"><span>ValoresRD <span class="footer-separator">/</span> Desde 2018</span><span>Bonos de la República Dominicana</span></footer>
 
   <dialog id="aboutDialog" aria-labelledby="aboutHeading">
     <div class="dialog-heading"><h2 id="aboutHeading">Acerca de ValoresRD</h2><button id="closeAbout" class="text-button" type="button" aria-label="Cerrar">Cerrar ×</button></div>
     <p>Un proyecto de C# nacido en 2018 para facilitar la valoración de bonos de la República Dominicana. Se diseñó como una alternativa asequible para firmas que necesitaban valorar sus títulos sin una suscripción a Bloomberg Terminal.</p>
-    <p>Esta edición recupera el motor original y un catálogo histórico de 70 instrumentos. Los cálculos se ejecutan en tu navegador.</p>
-    <p>El motor conserva limitaciones conocidas, especialmente en amortizaciones y algunos métodos de rendimiento y duración. Consulta la documentación antes de interpretar sus resultados.</p>
+    <p>Esta edición conserva el motor original e incorpora 235 registros del catálogo BCRD, con una implementación separada de sus metodologías. Los cálculos se ejecutan en tu navegador.</p>
+    <p>La fuente no incluye todos los términos de cada emisión. Se bloquean calendarios irregulares y plazos inconsistentes. Las valoraciones regulares suponen capital al vencimiento. Consulta la documentación antes de interpretar sus resultados.</p>
     <a class="source-link" href="https://github.com/0xLR/valoresrd" target="_blank" rel="noopener noreferrer">Código y metodología en GitHub ↗</a>
   </dialog>
   <script src="app.js"></script>

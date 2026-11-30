@@ -11,12 +11,14 @@ public static class Calculator
     {
         var entry = Utility.Catalog.SingleOrDefault(b => b.Id == request.Id);
         if (entry == null) return Failure("Selecciona un bono del catálogo.");
+        if (entry.UnsupportedReason != null) return Failure(entry.UnsupportedReason);
         var bond = entry.Bond;
         if (request.Settlement.Date <= bond.IssueDate || request.Settlement.Date >= bond.MaturityDate)
             return Failure("La fecha debe ser posterior a la emisión y anterior al vencimiento.");
         if (request.Nominal <= 0 || request.Nominal % bond.Denomination != 0 || request.Mode is < 1 or > 3 ||
             !double.IsFinite(request.Value) || request.Value <= 0 || (request.Mode == 1 && request.Value > 100))
             return Failure("Usa valores positivos, tasa hasta 100% y nominal en múltiplos de la denominación.");
+        if (entry.Methodology != null) return CatalogCalculator.Calculate(entry, request);
         var result = new Bono
         {
             Emisor = entry.Issuer, ISIN = bond.ISIN, Alias = bond.Alias, Moneda = bond.Currency,
@@ -37,7 +39,7 @@ public static class Calculator
             result.GenerateDataTable();
             result.SetMacaulayDuration();
             var table = result.GetPaymentsTable();
-            return new(result, table.Columns.Cast<DataColumn>().Select(c => c.ColumnName).ToArray(),
+            return new(ValuationResult.FromLegacy(result), table.Columns.Cast<DataColumn>().Select(c => c.ColumnName).ToArray(),
                 table.Rows.Cast<DataRow>().Select(r => r.ItemArray.Select(v => v?.ToString()).ToArray()).ToArray(), null);
         }
         catch (Exception ex) when (ex is ArgumentException or IndexOutOfRangeException or ArithmeticException)
@@ -50,4 +52,4 @@ public static class Calculator
 }
 
 public sealed record CalculationRequest(string Id, DateTime Settlement, int Nominal, int Mode, double Value);
-public sealed record CalculationResponse(Bono Result, string[] Columns, string[][] Payments, string Error);
+public sealed record CalculationResponse(ValuationResult Result, string[] Columns, string[][] Payments, string Error);

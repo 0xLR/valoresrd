@@ -10,8 +10,8 @@ if ($BaseUrl) {
         $response = Invoke-WebRequest "$BaseUrl$path" -TimeoutSec 15
         Assert ($response.StatusCode -eq 200) "Static resource unavailable: $path"
     }
-    $catalog = Invoke-RestMethod "$BaseUrl/data/bonds.json" -TimeoutSec 15
-    $expected = Get-Content (Join-Path $PSScriptRoot '../src/ValoresRD/wwwroot/data/bonds.json') -Raw | ConvertFrom-Json
+    $catalog = Invoke-RestMethod "$BaseUrl/data/newer_bonds.json" -TimeoutSec 15
+    $expected = Get-Content (Join-Path $PSScriptRoot '../src/ValoresRD/wwwroot/data/newer_bonds.json') -Raw | ConvertFrom-Json
     Assert ($catalog.Count -eq $expected.Count) 'Served catalog differs from the source'
     Assert ((@($catalog.Id | Sort-Object) -join ',') -eq (@($expected.Id | Sort-Object) -join ',')) 'Served catalog IDs differ'
     Write-Output 'PASS static host, WebAssembly loader, and JSON catalog'

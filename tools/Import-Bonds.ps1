@@ -32,5 +32,5 @@ $catalog = foreach ($spec in $specs) {
     }
 }
 if (($catalog.Id | Select-Object -Unique).Count -ne $catalog.Count) { throw 'Duplicate catalog IDs' }
-$catalog | ConvertTo-Json -Depth 5 | Set-Content -Encoding utf8 (Join-Path $PSScriptRoot '../src/ValoresRD/wwwroot/data/bonds.json')
+$catalog | ConvertTo-Json -Depth 5 | Set-Content -Encoding utf8 (Join-Path $PSScriptRoot '../tests/fixtures/legacy-bonds.json')
 Write-Output "Imported $($catalog.Count) historical bonds."

@@ -9,7 +9,7 @@
         if (!firstRender) return;
         try
         {
-            Utility.LoadJson(await Http.GetStringAsync("data/bonds.json"));
+            Utility.LoadJson(await Http.GetStringAsync("data/newer_bonds.json"));
             await JS.InvokeVoidAsync("valoresrd.initialize", Utility.Catalog);
         }
         catch (Exception)

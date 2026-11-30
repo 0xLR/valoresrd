@@ -6,6 +6,8 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="../../src/ValoresRD/*.cs" Exclude="../../src/ValoresRD/Program.cs;../../src/ValoresRD/BrowserCalculator.cs" Link="Engine/%(Filename)%(Extension)" />
-    <Content Include="../../src/ValoresRD/wwwroot/data/bonds.json" Link="Data/bonds.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../fixtures/*.json" Link="Fixtures/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../src/ValoresRD/wwwroot/data/newer_bonds.json" Link="Data/newer_bonds.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../data/bcrd-source.json" Link="Data/bcrd-source.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

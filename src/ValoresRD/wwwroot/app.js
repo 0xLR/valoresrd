@@ -6,6 +6,11 @@ let catalog = [];
 let lastCalculation = null;
 let busy = false;
 
+function todayISO() {
+  const today = new Date();
+  return `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+}
+
 function selectedEntry() {
   return catalog.find(entry => entry.id === $('titulo').value);
 }
@@ -19,7 +24,7 @@ function clearResults() {
 }
 
 function selectBond() {
-  const { bond, issuer } = selectedEntry();
+  const { bond, issuer, methodology, unsupportedReason } = selectedEntry();
   const nominal = $('valorNominalInput');
   nominal.min = nominal.step = bond.denomination;
   nominal.value = Math.ceil(Math.max(Number(nominal.value) || 100000, bond.denomination) / bond.denomination) * bond.denomination;
@@ -29,15 +34,20 @@ function selectBond() {
   const settlement = $('fechaPicker');
   settlement.min = start.toISOString().slice(0, 10);
   settlement.max = end.toISOString().slice(0, 10);
-  settlement.value = '2017-09-01';
-  if (settlement.value < settlement.min || settlement.value > settlement.max) settlement.value = settlement.min;
-  $('nominalCurrency').textContent = bond.currency;
-  $('nominalHelp').textContent = `Mínimo ${number(bond.denomination, 0)} ${bond.currency}, en múltiplos de ${number(bond.denomination, 0)}.`;
+  settlement.value = todayISO();
+  if (settlement.value < settlement.min) settlement.value = settlement.min;
+  if (settlement.value > settlement.max) settlement.value = settlement.max;
+  $('nominalCurrency').textContent = bond.currency || 'u.m.';
+  $('nominalHelp').textContent = methodology
+    ? 'Importe en unidades monetarias. La fuente no informa denominación mínima.'
+    : `Mínimo ${number(bond.denomination, 0)} ${bond.currency}, en múltiplos de ${number(bond.denomination, 0)}.`;
   $('dateHelp').textContent = `Del ${date(settlement.min)} al ${date(settlement.max)}.`;
   $('bondIssuer').textContent = issuer;
-  $('bondCurrency').textContent = bond.currency;
+  $('bondCurrency').textContent = bond.currency || 'Moneda no informada';
   $('bondHeading').textContent = bond.alias;
-  $('bondDescription').textContent = `${bond.type} · ISIN ${bond.isin}`;
+  $('bondDescription').textContent = `${methodology || bond.type} · ISIN ${bond.isin}`;
+  $('bondNotice').textContent = unsupportedReason || 'La fuente no informa moneda, denominación ni amortizaciones. Se suponen cupón constante y capital íntegro al vencimiento.';
+  $('calcularButton').disabled = Boolean(unsupportedReason);
   $('bondCoupon').textContent = `${number(bond.couponRate, 3).replace(/0+$/, '').replace(/[.,]$/, '')}%`;
   $('bondIssue').textContent = date(bond.issueDate);
   $('bondMaturity').textContent = date(bond.maturityDate);
@@ -50,9 +60,13 @@ function selectIssuer() {
   for (const entry of catalog.filter(entry => entry.issuer === $('emisorDrop').value)) {
     const option = document.createElement('option');
     option.value = entry.id;
-    option.textContent = `${entry.bond.alias} · ${number(entry.bond.couponRate, 2)}%`;
+    option.textContent = `${entry.bond.alias} · ${date(entry.bond.maturityDate)} · ${number(entry.bond.couponRate, 2)}%`;
+    if (catalog.filter(other => other.bond.isin === entry.bond.isin).length > 1) option.textContent += ` · #${entry.sourceId}`;
     $('titulo').append(option);
   }
+  const today = todayISO();
+  const current = catalog.find(entry => entry.issuer === $('emisorDrop').value && !entry.unsupportedReason && entry.bond.maturityDate.slice(0,10) > today);
+  if (current) $('titulo').value = current.id;
   selectBond();
 }
 
@@ -118,7 +132,7 @@ function renderResults(data) {
     ['Días a vencimiento', number(r.diasAVencimiento, 0)], ['Valor nominal', number(r.valorNominal)], ['Valor de compra', number(r.valorCompra)],
     ['Valor transado', number(r.valorTransado)], ['Rendimiento anual', number(r.yield * 100, 8) + '%'], ['Precio limpio', number(r.precioLimpio * 100, 8) + '%'],
     ['Precio sucio', number(r.precioSucio * 100, 8) + '%'], ['Cupón corrido', number(r.cuponCorrido)], ['Fecha de valoración', date(r.fechaLiquidacion)],
-    ['Ratio cupón', number(r.ratioCupon, 5)], ['Días acumulados', number(r.diasAcumulados, 0)], ['Duración (motor histórico)', number(r.macaulayDuration, 6)]
+    ['Ratio cupón', number(r.ratioCupon, 5)], ['Días acumulados', number(r.diasAcumulados, 0)], [r.usesCatalogMethod ? 'Duración Macaulay (años)' : 'Duración (motor histórico)', number(r.macaulayDuration, 6)]
   ];
   renderMetrics(r);
   $('valuationDate').textContent = `Liquidación al ${date(r.fechaLiquidacion)} · Nominal ${number(r.valorNominal)} ${r.moneda}`;
@@ -147,6 +161,7 @@ selectMode();
 $('calculationForm').addEventListener('submit', async event => {
   event.preventDefault();
   if (busy || !catalog.length || !$('calculationForm').reportValidity()) return;
+  if (selectedEntry().unsupportedReason) { $('status').textContent = selectedEntry().unsupportedReason; return; }
   const mode = modes.findIndex(name => $(name + 'Radio').checked) + 1;
   const request = { id: $('titulo').value, settlement: $('fechaPicker').value, nominal: Number($('valorNominalInput').value), mode, value: Number($(modes[mode - 1] + 'Input').value) };
   busy = true;
@@ -199,12 +214,14 @@ window.valoresrd = {
     $('emisorDrop').replaceChildren();
     for (const issuer of [...new Set(data.map(entry => entry.issuer))]) {
       const option = document.createElement('option');
-      option.textContent = option.value = issuer;
+      option.value = issuer;
+      option.textContent = ({ BCRD: 'Banco Central', Hacienda: 'Ministerio de Hacienda' })[issuer] || issuer;
       $('emisorDrop').append(option);
     }
+    if (data.some(entry => entry.issuer === 'BCRD')) $('emisorDrop').value = 'BCRD';
     selectIssuer();
     $('calculatorFields').disabled = false;
-    $('catalogCount').textContent = `${data.length} instrumentos históricos`;
+    $('catalogCount').textContent = `${data.length} instrumentos · catálogo BCRD`;
   },
   fail(message) {
     $('wasm-app').textContent = '';

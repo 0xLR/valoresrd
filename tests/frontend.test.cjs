@@ -57,7 +57,7 @@ function setup() {
   };
   vm.createContext(context);
   vm.runInContext(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), context);
-  const catalog = JSON.parse(fs.readFileSync(path.join(root, 'data/bonds.json'), 'utf8'), (key, value) => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(root, 'data/newer_bonds.json'), 'utf8'), (key, value) => {
     if (value && !Array.isArray(value) && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([k, v]) => [k[0].toLowerCase() + k.slice(1), v]));
     return value;
   });
@@ -76,16 +76,33 @@ const calculation = { result, columns: ['Flujo', 'Fecha de Pago', 'Días', 'Acum
 test('catalog, issuer changes, metadata and denomination alignment', async () => {
   const ui = setup();
   assert.equal(ui.get('calculatorFields').disabled, false);
-  assert.equal(ui.get('catalogCount').textContent, '70 instrumentos históricos');
-  assert.equal(ui.get('valorNominalInput').min, 10000);
-  assert.equal(ui.get('valorNominalInput').step, 10000);
-  assert.equal(ui.get('bondHeading').textContent, ui.catalog[0].bond.alias);
-  ui.get('emisorDrop').value = 'Ministerio de Hacienda';
+  assert.equal(ui.get('catalogCount').textContent, '235 instrumentos · catálogo BCRD');
+  assert.equal(ui.get('valorNominalInput').min, 1);
+  assert.equal(ui.get('valorNominalInput').step, 1);
+  const selected=ui.catalog.find(entry=>entry.id === ui.get('titulo').value);
+  assert.equal(ui.get('bondHeading').textContent, selected.bond.alias);
+  assert.equal(ui.get('emisorDrop').value, 'BCRD');
+  assert(ui.get('titulo').children.every(option => option.textContent.includes(ui.catalog.find(e=>e.id === option.value).bond.maturityDate.slice(0,4))), 'Maturity year missing from title options');
+  assert.equal(ui.get('bondCurrency').textContent, 'Moneda no informada');
+  ui.get('emisorDrop').value = 'Hacienda';
   await ui.get('emisorDrop').fire('change');
-  assert.equal(ui.get('titulo').children.length, 21);
-  assert.equal(ui.get('valorNominalInput').min, 100000);
-  assert.equal(ui.get('valorNominalInput').step, 100000);
+  assert.equal(ui.get('titulo').children.length, 31);
+  assert.equal(ui.get('valorNominalInput').min, 1);
+  assert.equal(ui.get('valorNominalInput').step, 1);
   assert.equal(ui.get('valorNominalInput').value % ui.get('valorNominalInput').step, 0);
+});
+
+test('unverified irregular schedules are visible but cannot be calculated', async () => {
+  const ui=setup();
+  const blocked=ui.catalog.find(entry=>entry.unsupportedReason);
+  ui.get('emisorDrop').value=blocked.issuer;
+  await ui.get('emisorDrop').fire('change');
+  ui.get('titulo').value=blocked.id;
+  await ui.get('titulo').fire('change');
+  assert.equal(ui.get('calcularButton').disabled,true);
+  assert.equal(ui.get('bondNotice').textContent,blocked.unsupportedReason);
+  await ui.get('calculationForm').fire('submit');
+  assert.equal(ui.calls.length,0);
 });
 
 test('three modes call the C# bridge, render results, and discard stale valuations', async () => {
@@ -101,7 +118,7 @@ test('three modes call the C# bridge, render results, and discard stale valuatio
     assert.equal(payload.mode, index + 1);
     assert.equal(payload.value, Number(ui.get(name + 'Input').value));
     assert.equal(payload.nominal, Number(ui.get('valorNominalInput').value));
-    assert.equal(payload.id, ui.catalog[0].id);
+    assert.equal(payload.id, ui.get('titulo').value);
     assert.equal(ui.get('ResultsContent').hidden, false);
     assert.equal(ui.get('tableContent').hidden, false);
     assert.equal(ui.get('keyMetrics').children.length, 3);

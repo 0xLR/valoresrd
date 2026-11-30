@@ -1,0 +1,4702 @@
+[
+  {
+    "Id": "bcrd-596",
+    "SourceId": 596,
+    "SourceTermYears": 7.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECD78",
+      "Alias": "BSDR2026",
+      "Type": "Bono",
+      "IssueDate": "2019-06-05",
+      "MaturityDate": "2026-06-05",
+      "CouponRate": 9.75,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-673",
+    "SourceId": 673,
+    "SourceTermYears": 2.5,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002227929",
+      "Alias": "NO170726",
+      "Type": "Bono",
+      "IssueDate": "2024-01-17",
+      "MaturityDate": "2026-07-17",
+      "CouponRate": 8.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-575",
+    "SourceId": 575,
+    "SourceTermYears": 7.0,
+    "Issuer": "PROMERICA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2003000125",
+      "Alias": "BS2PRO01",
+      "Type": "Bono",
+      "IssueDate": "2019-08-29",
+      "MaturityDate": "2026-08-29",
+      "CouponRate": 10.85,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-660",
+    "SourceId": 660,
+    "SourceTermYears": 3.0,
+    "Issuer": "PARVAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006804515",
+      "Alias": "BC10PA02",
+      "Type": "Bono",
+      "IssueDate": "2023-09-18",
+      "MaturityDate": "2026-09-18",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-617",
+    "SourceId": 617,
+    "SourceTermYears": 10.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011700823",
+      "Alias": "BS1APA06",
+      "Type": "Bono",
+      "IssueDate": "2016-09-19",
+      "MaturityDate": "2026-09-19",
+      "CouponRate": 8.9373,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-615",
+    "SourceId": 615,
+    "SourceTermYears": 10.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011700625",
+      "Alias": "BS1APA04",
+      "Type": "Bono",
+      "IssueDate": "2016-09-19",
+      "MaturityDate": "2026-09-19",
+      "CouponRate": 8.9373,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-616",
+    "SourceId": 616,
+    "SourceTermYears": 10.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011700724",
+      "Alias": "BS1APA05",
+      "Type": "Bono",
+      "IssueDate": "2016-09-19",
+      "MaturityDate": "2026-09-19",
+      "CouponRate": 8.9373,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-613",
+    "SourceId": 613,
+    "SourceTermYears": 10.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011700427",
+      "Alias": "BS1APA02",
+      "Type": "Bono",
+      "IssueDate": "2016-09-19",
+      "MaturityDate": "2026-09-19",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-612",
+    "SourceId": 612,
+    "SourceTermYears": 10.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011700328",
+      "Alias": "BS1APA01",
+      "Type": "Bono",
+      "IssueDate": "2016-09-19",
+      "MaturityDate": "2026-09-19",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-614",
+    "SourceId": 614,
+    "SourceTermYears": 10.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011700526",
+      "Alias": "BS1APA03",
+      "Type": "Bono",
+      "IssueDate": "2016-09-19",
+      "MaturityDate": "2026-09-19",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-661",
+    "SourceId": 661,
+    "SourceTermYears": 3.0,
+    "Issuer": "PARVAL",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006804614",
+      "Alias": "BC10PA03",
+      "Type": "Bono",
+      "IssueDate": "2023-09-28",
+      "MaturityDate": "2026-09-28",
+      "CouponRate": 10.0,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-618",
+    "SourceId": 618,
+    "SourceTermYears": 7.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011700922",
+      "Alias": "BS4APA01",
+      "Type": "Bono",
+      "IssueDate": "2019-11-05",
+      "MaturityDate": "2026-11-05",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-488",
+    "SourceId": 488,
+    "SourceTermYears": 10.5,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005205310",
+      "Alias": "MH32026",
+      "Type": "Bono",
+      "IssueDate": "2016-05-06",
+      "MaturityDate": "2026-11-06",
+      "CouponRate": 11.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-610",
+    "SourceId": 610,
+    "SourceTermYears": 5.0,
+    "Issuer": "ALPHA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2012601822",
+      "Alias": "BC5ALP02",
+      "Type": "Bono",
+      "IssueDate": "2021-11-17",
+      "MaturityDate": "2026-11-17",
+      "CouponRate": 5.5,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-606",
+    "SourceId": 606,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002223324",
+      "Alias": "NO271126",
+      "Type": "Bono",
+      "IssueDate": "2021-11-27",
+      "MaturityDate": "2026-11-27",
+      "CouponRate": 6.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-506",
+    "SourceId": 506,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000600620",
+      "Alias": "BS3BPD04",
+      "Type": "Bono",
+      "IssueDate": "2016-11-28",
+      "MaturityDate": "2026-11-28",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-505",
+    "SourceId": 505,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000600521",
+      "Alias": "BS3BPD03",
+      "Type": "Bono",
+      "IssueDate": "2016-11-28",
+      "MaturityDate": "2026-11-28",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-504",
+    "SourceId": 504,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000600422",
+      "Alias": "BS3BPD02",
+      "Type": "Bono",
+      "IssueDate": "2016-11-28",
+      "MaturityDate": "2026-11-28",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-503",
+    "SourceId": 503,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000600323",
+      "Alias": "BS3BPD01",
+      "Type": "Bono",
+      "IssueDate": "2016-11-28",
+      "MaturityDate": "2026-11-28",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-489",
+    "SourceId": 489,
+    "SourceTermYears": 10.5,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005205419",
+      "Alias": "MH42026",
+      "Type": "Bono",
+      "IssueDate": "2016-06-04",
+      "MaturityDate": "2026-12-04",
+      "CouponRate": 11.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-672",
+    "SourceId": 672,
+    "SourceTermYears": 3.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002227721",
+      "Alias": "NO111226",
+      "Type": "Bono",
+      "IssueDate": "2023-12-11",
+      "MaturityDate": "2026-12-11",
+      "CouponRate": 9.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-507",
+    "SourceId": 507,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000600729",
+      "Alias": "BS3BPD05",
+      "Type": "Bono",
+      "IssueDate": "2016-12-19",
+      "MaturityDate": "2026-12-19",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-508",
+    "SourceId": 508,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000600828",
+      "Alias": "BS3BPD06",
+      "Type": "Bono",
+      "IssueDate": "2016-12-19",
+      "MaturityDate": "2026-12-19",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-509",
+    "SourceId": 509,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000600927",
+      "Alias": "BS3BPD07",
+      "Type": "Bono",
+      "IssueDate": "2016-12-19",
+      "MaturityDate": "2026-12-19",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-510",
+    "SourceId": 510,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000601024",
+      "Alias": "BS3BPD08",
+      "Type": "Bono",
+      "IssueDate": "2016-12-19",
+      "MaturityDate": "2026-12-19",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-501",
+    "SourceId": 501,
+    "SourceTermYears": 7.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005207118",
+      "Alias": "MHUS2026",
+      "Type": "Bono",
+      "IssueDate": "2019-12-27",
+      "MaturityDate": "2026-12-27",
+      "CouponRate": 6.65,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-584",
+    "SourceId": 584,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200112",
+      "Alias": "VF1RDV01",
+      "Type": "Bono",
+      "IssueDate": "2016-12-28",
+      "MaturityDate": "2026-12-28",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-634",
+    "SourceId": 634,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002223621",
+      "Alias": "NO150127",
+      "Type": "Bono",
+      "IssueDate": "2022-01-15",
+      "MaturityDate": "2027-01-15",
+      "CouponRate": 8.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-581",
+    "SourceId": 581,
+    "SourceTermYears": 10.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579EBV85",
+      "Alias": "BSDR2027",
+      "Type": "Bono",
+      "IssueDate": "2017-01-25",
+      "MaturityDate": "2027-01-25",
+      "CouponRate": 5.95,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-532",
+    "SourceId": 532,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301017",
+      "Alias": "BC1DPP10",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-531",
+    "SourceId": 531,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300910",
+      "Alias": "BC1DPP09",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-530",
+    "SourceId": 530,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300811",
+      "Alias": "BC1DPP08",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-529",
+    "SourceId": 529,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300712",
+      "Alias": "BC1DPP07",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-528",
+    "SourceId": 528,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300613",
+      "Alias": "BC1DPP06",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-525",
+    "SourceId": 525,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300316",
+      "Alias": "BC1DPP03",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-526",
+    "SourceId": 526,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300415",
+      "Alias": "BC1DPP04",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-524",
+    "SourceId": 524,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300217",
+      "Alias": "BC1DPP02",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-523",
+    "SourceId": 523,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300118",
+      "Alias": "BC1DPP01",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-527",
+    "SourceId": 527,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014300514",
+      "Alias": "BC1DPP05",
+      "Type": "Bono",
+      "IssueDate": "2017-02-03",
+      "MaturityDate": "2027-02-03",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-490",
+    "SourceId": 490,
+    "SourceTermYears": 10.5,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005205617",
+      "Alias": "MH12027",
+      "Type": "Bono",
+      "IssueDate": "2016-08-05",
+      "MaturityDate": "2027-02-05",
+      "CouponRate": 11.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-635",
+    "SourceId": 635,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002223928",
+      "Alias": "NO120227",
+      "Type": "Bono",
+      "IssueDate": "2022-02-12",
+      "MaturityDate": "2027-02-12",
+      "CouponRate": 8.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-511",
+    "SourceId": 511,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000601123",
+      "Alias": "BS3BPD09",
+      "Type": "Bono",
+      "IssueDate": "2017-02-24",
+      "MaturityDate": "2027-02-24",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-512",
+    "SourceId": 512,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000601222",
+      "Alias": "BS3BPD10",
+      "Type": "Bono",
+      "IssueDate": "2017-02-24",
+      "MaturityDate": "2027-02-24",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-639",
+    "SourceId": 639,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002224223",
+      "Alias": "NO260227",
+      "Type": "Bono",
+      "IssueDate": "2022-02-26",
+      "MaturityDate": "2027-02-26",
+      "CouponRate": 8.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-579",
+    "SourceId": 579,
+    "SourceTermYears": 10.5,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005205716",
+      "Alias": "MHUS2027",
+      "Type": "Bono",
+      "IssueDate": "2016-09-05",
+      "MaturityDate": "2027-03-05",
+      "CouponRate": 6.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-640",
+    "SourceId": 640,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002224124",
+      "Alias": "NO120327",
+      "Type": "Bono",
+      "IssueDate": "2022-03-12",
+      "MaturityDate": "2027-03-12",
+      "CouponRate": 8.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-542",
+    "SourceId": 542,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302015",
+      "Alias": "BC1DPP20",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-541",
+    "SourceId": 541,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301918",
+      "Alias": "BC1DPP19",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-540",
+    "SourceId": 540,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301819",
+      "Alias": "BC1DPP18",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-539",
+    "SourceId": 539,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301710",
+      "Alias": "BC1DPP17",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-538",
+    "SourceId": 538,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301611",
+      "Alias": "BC1DPP16",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-536",
+    "SourceId": 536,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301413",
+      "Alias": "BC1DPP14",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-535",
+    "SourceId": 535,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301314",
+      "Alias": "BC1DPP13",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-534",
+    "SourceId": 534,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301215",
+      "Alias": "BC1DPP12",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-533",
+    "SourceId": 533,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301116",
+      "Alias": "BC1DPP11",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-537",
+    "SourceId": 537,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014301512",
+      "Alias": "BC1DPP15",
+      "Type": "Bono",
+      "IssueDate": "2017-03-31",
+      "MaturityDate": "2027-03-31",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-597",
+    "SourceId": 597,
+    "SourceTermYears": 21.1,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "Bond": {
+      "ISIN": "USP3579EAG28",
+      "Alias": "BSRD2027",
+      "Type": "Bono",
+      "IssueDate": "2006-03-20",
+      "MaturityDate": "2027-04-20",
+      "CouponRate": 8.625,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-662",
+    "SourceId": 662,
+    "SourceTermYears": 4.0,
+    "Issuer": "PARVAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": "El plazo declarado no coincide con las fechas de emisión y vencimiento. Se deben verificar los términos antes de valorar.",
+    "Bond": {
+      "ISIN": "DO2006804721",
+      "Alias": "BC11PA01",
+      "Type": "Bono",
+      "IssueDate": "2023-10-26",
+      "MaturityDate": "2027-04-26",
+      "CouponRate": 10.3,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-663",
+    "SourceId": 663,
+    "SourceTermYears": 4.0,
+    "Issuer": "REMIX",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "Bond": {
+      "ISIN": "DO2013001626",
+      "Alias": "BC6REM02",
+      "Type": "Bono",
+      "IssueDate": "2023-11-09",
+      "MaturityDate": "2027-04-30",
+      "CouponRate": 6.7,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-549",
+    "SourceId": 549,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302718",
+      "Alias": "BC1DPP27",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-552",
+    "SourceId": 552,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303013",
+      "Alias": "BC1DPP30",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-551",
+    "SourceId": 551,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302916",
+      "Alias": "BC1DPP29",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-550",
+    "SourceId": 550,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302817",
+      "Alias": "BC1DPP28",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-548",
+    "SourceId": 548,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302619",
+      "Alias": "BC1DPP26",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-544",
+    "SourceId": 544,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302213",
+      "Alias": "BC1DPP22",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-546",
+    "SourceId": 546,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302411",
+      "Alias": "BC1DPP24",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-543",
+    "SourceId": 543,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302114",
+      "Alias": "BC1DPP21",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-547",
+    "SourceId": 547,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302510",
+      "Alias": "BC1DPP25",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-545",
+    "SourceId": 545,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014302312",
+      "Alias": "BC1DPP23",
+      "Type": "Bono",
+      "IssueDate": "2017-05-09",
+      "MaturityDate": "2027-05-09",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-561",
+    "SourceId": 561,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303914",
+      "Alias": "BC1DPP39",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-560",
+    "SourceId": 560,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303815",
+      "Alias": "BC1DPP38",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-559",
+    "SourceId": 559,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303716",
+      "Alias": "BC1DPP37",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-558",
+    "SourceId": 558,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303617",
+      "Alias": "BC1DPP36",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-562",
+    "SourceId": 562,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304011",
+      "Alias": "BC1DPP40",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-556",
+    "SourceId": 556,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303419",
+      "Alias": "BC1DPP34",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-555",
+    "SourceId": 555,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303310",
+      "Alias": "BC1DPP33",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-554",
+    "SourceId": 554,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303211",
+      "Alias": "BC1DPP32",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-553",
+    "SourceId": 553,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303112",
+      "Alias": "BC1DPP31",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-557",
+    "SourceId": 557,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014303518",
+      "Alias": "BC1DPP35",
+      "Type": "Bono",
+      "IssueDate": "2017-06-30",
+      "MaturityDate": "2027-06-30",
+      "CouponRate": 6.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-569",
+    "SourceId": 569,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304714",
+      "Alias": "BC1DPP47",
+      "Type": "Bono",
+      "IssueDate": "2017-08-17",
+      "MaturityDate": "2027-08-17",
+      "CouponRate": 6.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-568",
+    "SourceId": 568,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304615",
+      "Alias": "BC1DPP46",
+      "Type": "Bono",
+      "IssueDate": "2017-08-17",
+      "MaturityDate": "2027-08-17",
+      "CouponRate": 6.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-566",
+    "SourceId": 566,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304417",
+      "Alias": "BC1DPP44",
+      "Type": "Bono",
+      "IssueDate": "2017-08-17",
+      "MaturityDate": "2027-08-17",
+      "CouponRate": 6.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-567",
+    "SourceId": 567,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304516",
+      "Alias": "BC1DPP45",
+      "Type": "Bono",
+      "IssueDate": "2017-08-17",
+      "MaturityDate": "2027-08-17",
+      "CouponRate": 6.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-563",
+    "SourceId": 563,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304110",
+      "Alias": "BC1DPP41",
+      "Type": "Bono",
+      "IssueDate": "2017-08-17",
+      "MaturityDate": "2027-08-17",
+      "CouponRate": 6.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-565",
+    "SourceId": 565,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304318",
+      "Alias": "BC1DPP43",
+      "Type": "Bono",
+      "IssueDate": "2017-08-17",
+      "MaturityDate": "2027-08-17",
+      "CouponRate": 6.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-564",
+    "SourceId": 564,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304219",
+      "Alias": "BC1DPP42",
+      "Type": "Bono",
+      "IssueDate": "2017-08-17",
+      "MaturityDate": "2027-08-17",
+      "CouponRate": 6.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-707",
+    "SourceId": 707,
+    "SourceTermYears": 2.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002261027",
+      "Alias": "NO011027",
+      "Type": "Bono",
+      "IssueDate": "2025-10-01",
+      "MaturityDate": "2027-10-01",
+      "CouponRate": 8.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-513",
+    "SourceId": 513,
+    "SourceTermYears": 8.0,
+    "Issuer": "SANTA CRUZ",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2003800623",
+      "Alias": "BS2BSC01",
+      "Type": "Bono",
+      "IssueDate": "2019-10-09",
+      "MaturityDate": "2027-10-09",
+      "CouponRate": 10.15,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-680",
+    "SourceId": 680,
+    "SourceTermYears": 4.0,
+    "Issuer": "UNITED CAPITAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": "El plazo declarado no coincide con las fechas de emisión y vencimiento. Se deben verificar los términos antes de valorar.",
+    "Bond": {
+      "ISIN": "DO2012704527",
+      "Alias": "BC6UCA01",
+      "Type": "Bono",
+      "IssueDate": "2023-12-19",
+      "MaturityDate": "2027-10-19",
+      "CouponRate": 10.0,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-681",
+    "SourceId": 681,
+    "SourceTermYears": 4.0,
+    "Issuer": "UNITED CAPITAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": "El plazo declarado no coincide con las fechas de emisión y vencimiento. Se deben verificar los términos antes de valorar.",
+    "Bond": {
+      "ISIN": "DO2012704626",
+      "Alias": "BC6UCA02",
+      "Type": "Bono",
+      "IssueDate": "2023-12-19",
+      "MaturityDate": "2027-10-19",
+      "CouponRate": 10.0,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-682",
+    "SourceId": 682,
+    "SourceTermYears": 4.0,
+    "Issuer": "UNITED CAPITAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": "El plazo declarado no coincide con las fechas de emisión y vencimiento. Se deben verificar los términos antes de valorar.",
+    "Bond": {
+      "ISIN": "DO2012704725",
+      "Alias": "BC6UCA03",
+      "Type": "Bono",
+      "IssueDate": "2023-12-19",
+      "MaturityDate": "2027-10-19",
+      "CouponRate": 10.0,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-574",
+    "SourceId": 574,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014305216",
+      "Alias": "BC1DPP52",
+      "Type": "Bono",
+      "IssueDate": "2017-11-14",
+      "MaturityDate": "2027-11-14",
+      "CouponRate": 5.9,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-573",
+    "SourceId": 573,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014305117",
+      "Alias": "BC1DPP51",
+      "Type": "Bono",
+      "IssueDate": "2017-11-14",
+      "MaturityDate": "2027-11-14",
+      "CouponRate": 5.9,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-571",
+    "SourceId": 571,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304912",
+      "Alias": "BC1DPP49",
+      "Type": "Bono",
+      "IssueDate": "2017-11-14",
+      "MaturityDate": "2027-11-14",
+      "CouponRate": 5.9,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-570",
+    "SourceId": 570,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014304813",
+      "Alias": "BC1DPP48",
+      "Type": "Bono",
+      "IssueDate": "2017-11-14",
+      "MaturityDate": "2027-11-14",
+      "CouponRate": 5.9,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-572",
+    "SourceId": 572,
+    "SourceTermYears": 10.0,
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014305018",
+      "Alias": "BC1DPP50",
+      "Type": "Bono",
+      "IssueDate": "2017-11-14",
+      "MaturityDate": "2027-11-14",
+      "CouponRate": 5.9,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-517",
+    "SourceId": 517,
+    "SourceTermYears": 10.0,
+    "Issuer": "CEPM",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2009904510",
+      "Alias": "BC4CPM01",
+      "Type": "Bono",
+      "IssueDate": "2017-11-20",
+      "MaturityDate": "2027-11-20",
+      "CouponRate": 5.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-694",
+    "SourceId": 694,
+    "SourceTermYears": 3.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002228612",
+      "Alias": "NO031227",
+      "Type": "Bono",
+      "IssueDate": "2024-12-03",
+      "MaturityDate": "2027-12-03",
+      "CouponRate": 8.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-697",
+    "SourceId": 697,
+    "SourceTermYears": 3.0,
+    "Issuer": "PRIMMA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2030300126",
+      "Alias": "BC1PRI01",
+      "Type": "Bono",
+      "IssueDate": "2024-12-17",
+      "MaturityDate": "2027-12-17",
+      "CouponRate": 10.5,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-698",
+    "SourceId": 698,
+    "SourceTermYears": 3.0,
+    "Issuer": "PRIMMA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2030300225",
+      "Alias": "BC1PRI02",
+      "Type": "Bono",
+      "IssueDate": "2024-12-17",
+      "MaturityDate": "2027-12-17",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-491",
+    "SourceId": 491,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005251025",
+      "Alias": "MH12028",
+      "Type": "Bono",
+      "IssueDate": "2013-02-04",
+      "MaturityDate": "2028-02-04",
+      "CouponRate": 18.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-731",
+    "SourceId": 731,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002226525",
+      "Alias": "NO180228",
+      "Type": "Bono",
+      "IssueDate": "2023-02-18",
+      "MaturityDate": "2028-02-18",
+      "CouponRate": 15.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-695",
+    "SourceId": 695,
+    "SourceTermYears": 3.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002228729",
+      "Alias": "NO030328",
+      "Type": "Bono",
+      "IssueDate": "2025-03-03",
+      "MaturityDate": "2028-03-03",
+      "CouponRate": 9.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-696",
+    "SourceId": 696,
+    "SourceTermYears": 3.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002230824",
+      "Alias": "NO310328",
+      "Type": "Bono",
+      "IssueDate": "2025-03-31",
+      "MaturityDate": "2028-03-31",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-492",
+    "SourceId": 492,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005252429",
+      "Alias": "MH22028",
+      "Type": "Bono",
+      "IssueDate": "2013-05-05",
+      "MaturityDate": "2028-05-05",
+      "CouponRate": 13.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-628",
+    "SourceId": 628,
+    "SourceTermYears": 7.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005208728",
+      "Alias": "MH42028",
+      "Type": "Bono",
+      "IssueDate": "2021-06-11",
+      "MaturityDate": "2028-06-11",
+      "CouponRate": 8.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-598",
+    "SourceId": 598,
+    "SourceTermYears": 10.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECB13",
+      "Alias": "BSRD2028",
+      "Type": "Bono",
+      "IssueDate": "2018-07-19",
+      "MaturityDate": "2028-07-19",
+      "CouponRate": 6.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-576",
+    "SourceId": 576,
+    "SourceTermYears": 10.0,
+    "Issuer": "BHD LEON",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000700123",
+      "Alias": "BS1BHD01",
+      "Type": "Bono",
+      "IssueDate": "2018-08-10",
+      "MaturityDate": "2028-08-10",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-493",
+    "SourceId": 493,
+    "SourceTermYears": 10.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "Bond": {
+      "ISIN": "DO1005206516",
+      "Alias": "MH32028",
+      "Type": "Bono",
+      "IssueDate": "2018-08-10",
+      "MaturityDate": "2028-08-11",
+      "CouponRate": 10.75,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-518",
+    "SourceId": 518,
+    "SourceTermYears": 10.0,
+    "Issuer": "CONSORCIO MINERO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2015200127",
+      "Alias": "BC1CMD01",
+      "Type": "Bono",
+      "IssueDate": "2018-08-28",
+      "MaturityDate": "2028-08-28",
+      "CouponRate": 12.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-585",
+    "SourceId": 585,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200211",
+      "Alias": "VF1RDV02",
+      "Type": "Bono",
+      "IssueDate": "2018-08-28",
+      "MaturityDate": "2028-08-28",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-738",
+    "SourceId": 738,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002227317",
+      "Alias": "NO150928",
+      "Type": "Bono",
+      "IssueDate": "2023-09-15",
+      "MaturityDate": "2028-09-15",
+      "CouponRate": 11.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-519",
+    "SourceId": 519,
+    "SourceTermYears": 10.0,
+    "Issuer": "CONSORCIO MINERO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2015200226",
+      "Alias": "BC1CMD02",
+      "Type": "Bono",
+      "IssueDate": "2018-09-18",
+      "MaturityDate": "2028-09-18",
+      "CouponRate": 12.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-520",
+    "SourceId": 520,
+    "SourceTermYears": 10.0,
+    "Issuer": "CONSORCIO MINERO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2015200325",
+      "Alias": "BC1CMD03",
+      "Type": "Bono",
+      "IssueDate": "2018-11-16",
+      "MaturityDate": "2028-11-16",
+      "CouponRate": 12.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-709",
+    "SourceId": 709,
+    "SourceTermYears": 3.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002261324",
+      "Alias": "NO241128",
+      "Type": "Bono",
+      "IssueDate": "2025-11-24",
+      "MaturityDate": "2028-11-24",
+      "CouponRate": 9.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-674",
+    "SourceId": 674,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002228125",
+      "Alias": "NO090229",
+      "Type": "Bono",
+      "IssueDate": "2024-02-09",
+      "MaturityDate": "2029-02-09",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-650",
+    "SourceId": 650,
+    "SourceTermYears": 7.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECP09",
+      "Alias": "BSRD2029",
+      "Type": "Bono",
+      "IssueDate": "2022-02-22",
+      "MaturityDate": "2029-02-22",
+      "CouponRate": 5.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-593",
+    "SourceId": 593,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014201029",
+      "Alias": "VF1RDV10",
+      "Type": "Bono",
+      "IssueDate": "2019-03-12",
+      "MaturityDate": "2029-03-12",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-592",
+    "SourceId": 592,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200922",
+      "Alias": "VF1RDV09",
+      "Type": "Bono",
+      "IssueDate": "2019-03-12",
+      "MaturityDate": "2029-03-12",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-591",
+    "SourceId": 591,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200823",
+      "Alias": "VF1RDV08",
+      "Type": "Bono",
+      "IssueDate": "2019-03-12",
+      "MaturityDate": "2029-03-12",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-590",
+    "SourceId": 590,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200724",
+      "Alias": "VF1RDV07",
+      "Type": "Bono",
+      "IssueDate": "2019-03-12",
+      "MaturityDate": "2029-03-12",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-586",
+    "SourceId": 586,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200328",
+      "Alias": "VF1RDV03",
+      "Type": "Bono",
+      "IssueDate": "2019-03-12",
+      "MaturityDate": "2029-03-12",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-588",
+    "SourceId": 588,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200526",
+      "Alias": "VF1RDV05",
+      "Type": "Bono",
+      "IssueDate": "2019-03-12",
+      "MaturityDate": "2029-03-12",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-587",
+    "SourceId": 587,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200427",
+      "Alias": "VF1RDV04",
+      "Type": "Bono",
+      "IssueDate": "2019-03-12",
+      "MaturityDate": "2029-03-12",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-589",
+    "SourceId": 589,
+    "SourceTermYears": 10.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014200625",
+      "Alias": "VF1RDV06",
+      "Type": "Bono",
+      "IssueDate": "2019-03-12",
+      "MaturityDate": "2029-03-12",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-521",
+    "SourceId": 521,
+    "SourceTermYears": 10.0,
+    "Issuer": "CONSORCIO MINERO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2015200424",
+      "Alias": "BC1CMD04",
+      "Type": "Bono",
+      "IssueDate": "2019-05-01",
+      "MaturityDate": "2029-05-01",
+      "CouponRate": 11.5,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-699",
+    "SourceId": 699,
+    "SourceTermYears": 5.0,
+    "Issuer": "CCI",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2025800114",
+      "Alias": "BC1CCI01",
+      "Type": "Bono",
+      "IssueDate": "2024-05-24",
+      "MaturityDate": "2029-05-24",
+      "CouponRate": 12.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-624",
+    "SourceId": 624,
+    "SourceTermYears": 10.0,
+    "Issuer": "GULFSTREAM",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2016300124",
+      "Alias": "BC1GUL01",
+      "Type": "Bono",
+      "IssueDate": "2019-05-28",
+      "MaturityDate": "2029-05-28",
+      "CouponRate": 11.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-625",
+    "SourceId": 625,
+    "SourceTermYears": 10.0,
+    "Issuer": "GULFSTREAM",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2016300223",
+      "Alias": "BC1GUL02",
+      "Type": "Bono",
+      "IssueDate": "2019-06-24",
+      "MaturityDate": "2029-06-24",
+      "CouponRate": 11.15,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-594",
+    "SourceId": 594,
+    "SourceTermYears": 9.0,
+    "Issuer": "Hacienda",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005208215",
+      "Alias": "MHUS2029",
+      "Type": "Bono",
+      "IssueDate": "2020-06-26",
+      "MaturityDate": "2029-06-26",
+      "CouponRate": 6.95,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-494",
+    "SourceId": 494,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005204412",
+      "Alias": "MH12029",
+      "Type": "Bono",
+      "IssueDate": "2014-07-06",
+      "MaturityDate": "2029-07-06",
+      "CouponRate": 11.375,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-468",
+    "SourceId": 468,
+    "SourceTermYears": 4.0,
+    "Issuer": "UNITED CAPITAL",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2012704824",
+      "Alias": "BC7UCA01",
+      "Type": "Bono",
+      "IssueDate": "2025-08-12",
+      "MaturityDate": "2029-08-12",
+      "CouponRate": 0.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-522",
+    "SourceId": 522,
+    "SourceTermYears": 10.0,
+    "Issuer": "CONSORCIO MINERO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2015200523",
+      "Alias": "BC1CMD05",
+      "Type": "Bono",
+      "IssueDate": "2019-08-15",
+      "MaturityDate": "2029-08-15",
+      "CouponRate": 11.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-649",
+    "SourceId": 649,
+    "SourceTermYears": 7.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005211227",
+      "Alias": "MH32029",
+      "Type": "Bono",
+      "IssueDate": "2022-09-23",
+      "MaturityDate": "2029-09-23",
+      "CouponRate": 12.75,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-708",
+    "SourceId": 708,
+    "SourceTermYears": 4.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002261126",
+      "Alias": "NO280929",
+      "Type": "Bono",
+      "IssueDate": "2025-09-28",
+      "MaturityDate": "2029-09-28",
+      "CouponRate": 9.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-683",
+    "SourceId": 683,
+    "SourceTermYears": 7.0,
+    "Issuer": "LAFISE",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2015500120",
+      "Alias": "BC1LAF01",
+      "Type": "Bono",
+      "IssueDate": "2022-10-26",
+      "MaturityDate": "2029-10-26",
+      "CouponRate": 13.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-495",
+    "SourceId": 495,
+    "SourceTermYears": 10.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005207027",
+      "Alias": "MH22029",
+      "Type": "Bono",
+      "IssueDate": "2019-11-08",
+      "MaturityDate": "2029-11-08",
+      "CouponRate": 10.75,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-710",
+    "SourceId": 710,
+    "SourceTermYears": 4.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002261423",
+      "Alias": "NO301129",
+      "Type": "Bono",
+      "IssueDate": "2025-11-30",
+      "MaturityDate": "2029-11-30",
+      "CouponRate": 9.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-496",
+    "SourceId": 496,
+    "SourceTermYears": 10.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005207217",
+      "Alias": "MH12030",
+      "Type": "Bono",
+      "IssueDate": "2020-01-11",
+      "MaturityDate": "2030-01-11",
+      "CouponRate": 10.375,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-722",
+    "SourceId": 722,
+    "SourceTermYears": 4.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002261522",
+      "Alias": "NO180130",
+      "Type": "Bono",
+      "IssueDate": "2026-01-18",
+      "MaturityDate": "2030-01-18",
+      "CouponRate": 9.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-700",
+    "SourceId": 700,
+    "SourceTermYears": 5.0,
+    "Issuer": "CCI",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2025800213",
+      "Alias": "BC1CCI02",
+      "Type": "Bono",
+      "IssueDate": "2025-01-23",
+      "MaturityDate": "2030-01-23",
+      "CouponRate": 11.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-599",
+    "SourceId": 599,
+    "SourceTermYears": 10.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECF27",
+      "Alias": "BSRD2030",
+      "Type": "Bono",
+      "IssueDate": "2020-01-30",
+      "MaturityDate": "2030-01-30",
+      "CouponRate": 4.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-723",
+    "SourceId": 723,
+    "SourceTermYears": 4.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002261621",
+      "Alias": "NO010230",
+      "Type": "Bono",
+      "IssueDate": "2026-02-01",
+      "MaturityDate": "2030-02-01",
+      "CouponRate": 9.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-607",
+    "SourceId": 607,
+    "SourceTermYears": 10.0,
+    "Issuer": "ACERO ESTRELLA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2018100126",
+      "Alias": "BC1AES01",
+      "Type": "Bono",
+      "IssueDate": "2020-02-14",
+      "MaturityDate": "2030-02-14",
+      "CouponRate": 12.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-580",
+    "SourceId": 580,
+    "SourceTermYears": 10.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005207829",
+      "Alias": "COV2030",
+      "Type": "Bono",
+      "IssueDate": "2020-02-28",
+      "MaturityDate": "2030-02-28",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-727",
+    "SourceId": 727,
+    "SourceTermYears": 4.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002261829",
+      "Alias": "NO010330",
+      "Type": "Bono",
+      "IssueDate": "2026-03-01",
+      "MaturityDate": "2030-03-01",
+      "CouponRate": 9.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-714",
+    "SourceId": 714,
+    "SourceTermYears": 5.0,
+    "Issuer": "CCI",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2025800312",
+      "Alias": "BC1CCI03",
+      "Type": "Bono",
+      "IssueDate": "2025-04-15",
+      "MaturityDate": "2030-04-15",
+      "CouponRate": 11.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-715",
+    "SourceId": 715,
+    "SourceTermYears": 5.0,
+    "Issuer": "CCI",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2025800411",
+      "Alias": "BC1CCI04",
+      "Type": "Bono",
+      "IssueDate": "2025-07-28",
+      "MaturityDate": "2030-07-28",
+      "CouponRate": 12.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-716",
+    "SourceId": 716,
+    "SourceTermYears": 5.0,
+    "Issuer": "BANFONDESA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2014500428",
+      "Alias": "BSC3BFS01",
+      "Type": "Bono",
+      "IssueDate": "2025-09-10",
+      "MaturityDate": "2030-09-10",
+      "CouponRate": 10.0,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-664",
+    "SourceId": 664,
+    "SourceTermYears": 7.0,
+    "Issuer": "ASOC CIBAO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2003700229",
+      "Alias": "BS2ACI01",
+      "Type": "Bono",
+      "IssueDate": "2023-10-27",
+      "MaturityDate": "2030-10-27",
+      "CouponRate": 10.3,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-608",
+    "SourceId": 608,
+    "SourceTermYears": 10.0,
+    "Issuer": "ACERO ESTRELLA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2018100225",
+      "Alias": "BC1AES02",
+      "Type": "Bono",
+      "IssueDate": "2020-11-12",
+      "MaturityDate": "2030-11-12",
+      "CouponRate": 11.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-633",
+    "SourceId": 633,
+    "SourceTermYears": 10.0,
+    "Issuer": "SANTA CRUZ",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2003800722",
+      "Alias": "BS3BSC01",
+      "Type": "Bono",
+      "IssueDate": "2020-11-12",
+      "MaturityDate": "2030-11-12",
+      "CouponRate": 9.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-609",
+    "SourceId": 609,
+    "SourceTermYears": 10.0,
+    "Issuer": "ACERO ESTRELLA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2018100324",
+      "Alias": "BC1AES03",
+      "Type": "Bono",
+      "IssueDate": "2020-11-30",
+      "MaturityDate": "2030-11-30",
+      "CouponRate": 11.25,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-620",
+    "SourceId": 620,
+    "SourceTermYears": 10.0,
+    "Issuer": "BHD LEON",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000700222",
+      "Alias": "BS2BHD01",
+      "Type": "Bono",
+      "IssueDate": "2020-12-28",
+      "MaturityDate": "2030-12-28",
+      "CouponRate": 9.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-621",
+    "SourceId": 621,
+    "SourceTermYears": 10.0,
+    "Issuer": "BHD LEON",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000700321",
+      "Alias": "BS2BHD02",
+      "Type": "Bono",
+      "IssueDate": "2020-12-30",
+      "MaturityDate": "2030-12-30",
+      "CouponRate": 9.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-656",
+    "SourceId": 656,
+    "SourceTermYears": 8.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECR64",
+      "Alias": "BSRD2031",
+      "Type": "Bono",
+      "IssueDate": "2023-02-03",
+      "MaturityDate": "2031-02-03",
+      "CouponRate": 7.05,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-675",
+    "SourceId": 675,
+    "SourceTermYears": 7.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005213025",
+      "Alias": "MH22031",
+      "Type": "Bono",
+      "IssueDate": "2024-02-09",
+      "MaturityDate": "2031-02-09",
+      "CouponRate": 10.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-632",
+    "SourceId": 632,
+    "SourceTermYears": 10.0,
+    "Issuer": "PROMERICA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2003000224",
+      "Alias": "BS3PRO01",
+      "Type": "Bono",
+      "IssueDate": "2021-04-05",
+      "MaturityDate": "2031-04-05",
+      "CouponRate": 9.2,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-627",
+    "SourceId": 627,
+    "SourceTermYears": 10.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005208629",
+      "Alias": "MH12031",
+      "Type": "Bono",
+      "IssueDate": "2021-06-11",
+      "MaturityDate": "2031-06-11",
+      "CouponRate": 8.625,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-629",
+    "SourceId": 629,
+    "SourceTermYears": 10.0,
+    "Issuer": "ING. ESTRELLA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2020000124",
+      "Alias": "BC1IES01",
+      "Type": "Bono",
+      "IssueDate": "2021-09-30",
+      "MaturityDate": "2031-09-30",
+      "CouponRate": 8.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-742",
+    "SourceId": 742,
+    "SourceTermYears": 5.0,
+    "Issuer": "BCRD",
+    "Methodology": "ICMA",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1002262322",
+      "Alias": "NO101031",
+      "Type": "Bono",
+      "IssueDate": "2026-10-10",
+      "MaturityDate": "2031-10-10",
+      "CouponRate": 10.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 5
+    }
+  },
+  {
+    "Id": "bcrd-630",
+    "SourceId": 630,
+    "SourceTermYears": 10.0,
+    "Issuer": "ING. ESTRELLA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2020000223",
+      "Alias": "BC1IES02",
+      "Type": "Bono",
+      "IssueDate": "2021-10-13",
+      "MaturityDate": "2031-10-13",
+      "CouponRate": 8.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-638",
+    "SourceId": 638,
+    "SourceTermYears": 10.0,
+    "Issuer": "FID BONA CAPITAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2020200120",
+      "Alias": "VF1BOC01",
+      "Type": "Bono",
+      "IssueDate": "2021-11-29",
+      "MaturityDate": "2031-11-29",
+      "CouponRate": 9.45,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-619",
+    "SourceId": 619,
+    "SourceTermYears": 10.0,
+    "Issuer": "BANESCO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2010200122",
+      "Alias": "BS1BAN01",
+      "Type": "Bono",
+      "IssueDate": "2021-12-02",
+      "MaturityDate": "2031-12-02",
+      "CouponRate": 9.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-622",
+    "SourceId": 622,
+    "SourceTermYears": 10.0,
+    "Issuer": "EGE ITABO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006901311",
+      "Alias": "BC1ITA01",
+      "Type": "Bono",
+      "IssueDate": "2021-12-08",
+      "MaturityDate": "2031-12-08",
+      "CouponRate": 5.65,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-636",
+    "SourceId": 636,
+    "SourceTermYears": 10.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011701029",
+      "Alias": "BS5APA01",
+      "Type": "Bono",
+      "IssueDate": "2021-12-15",
+      "MaturityDate": "2031-12-15",
+      "CouponRate": 8.75,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-684",
+    "SourceId": 684,
+    "SourceTermYears": 8.0,
+    "Issuer": "SANTA CRUZ",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2003800821",
+      "Alias": "BS4BSC01",
+      "Type": "Bono",
+      "IssueDate": "2023-12-15",
+      "MaturityDate": "2031-12-15",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-641",
+    "SourceId": 641,
+    "SourceTermYears": 10.0,
+    "Issuer": "CARIBE",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006302122",
+      "Alias": "BS3BCA01",
+      "Type": "Bono",
+      "IssueDate": "2021-12-21",
+      "MaturityDate": "2031-12-21",
+      "CouponRate": 9.5,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-637",
+    "SourceId": 637,
+    "SourceTermYears": 10.0,
+    "Issuer": "EGE ITABO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006901410",
+      "Alias": "BC1ITA02",
+      "Type": "Bono",
+      "IssueDate": "2022-01-27",
+      "MaturityDate": "2032-01-27",
+      "CouponRate": 5.15,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-644",
+    "SourceId": 644,
+    "SourceTermYears": 10.0,
+    "Issuer": "EGE ITABO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006901527",
+      "Alias": "BC1ITA03",
+      "Type": "Bono",
+      "IssueDate": "2022-02-23",
+      "MaturityDate": "2032-02-23",
+      "CouponRate": 5.15,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-497",
+    "SourceId": 497,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005206011",
+      "Alias": "MH12032",
+      "Type": "Bono",
+      "IssueDate": "2017-03-05",
+      "MaturityDate": "2032-03-05",
+      "CouponRate": 12.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-686",
+    "SourceId": 686,
+    "SourceTermYears": 10.0,
+    "Issuer": "PROMERICA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2003000323",
+      "Alias": "BS4PRO01",
+      "Type": "Bono",
+      "IssueDate": "2022-07-27",
+      "MaturityDate": "2032-07-27",
+      "CouponRate": 13.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-685",
+    "SourceId": 685,
+    "SourceTermYears": 10.0,
+    "Issuer": "RESERVAS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2002500422",
+      "Alias": "BS2BR01",
+      "Type": "Bono",
+      "IssueDate": "2022-07-27",
+      "MaturityDate": "2032-07-27",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-687",
+    "SourceId": 687,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000601321",
+      "Alias": "BS4BPD01",
+      "Type": "Bono",
+      "IssueDate": "2022-08-18",
+      "MaturityDate": "2032-08-18",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-688",
+    "SourceId": 688,
+    "SourceTermYears": 10.0,
+    "Issuer": "BHD",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000700420",
+      "Alias": "BS2BHD03",
+      "Type": "Bono",
+      "IssueDate": "2022-08-25",
+      "MaturityDate": "2032-08-25",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-605",
+    "SourceId": 605,
+    "SourceTermYears": 12.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECH82",
+      "Alias": "BSRD2032",
+      "Type": "Bono",
+      "IssueDate": "2020-09-23",
+      "MaturityDate": "2032-09-23",
+      "CouponRate": 4.875,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-655",
+    "SourceId": 655,
+    "SourceTermYears": 10.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECQ81",
+      "Alias": "BSDR2033",
+      "Type": "Bono",
+      "IssueDate": "2023-02-03",
+      "MaturityDate": "2033-02-03",
+      "CouponRate": 13.625,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-665",
+    "SourceId": 665,
+    "SourceTermYears": 10.0,
+    "Issuer": "HAINA INVESTMENT",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2022700119",
+      "Alias": "BC1HIT01",
+      "Type": "Bono",
+      "IssueDate": "2023-02-17",
+      "MaturityDate": "2033-02-17",
+      "CouponRate": 8.45,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-651",
+    "SourceId": 651,
+    "SourceTermYears": 11.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECN50",
+      "Alias": "BSRD2033",
+      "Type": "Bono",
+      "IssueDate": "2022-02-22",
+      "MaturityDate": "2033-02-22",
+      "CouponRate": 6.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-666",
+    "SourceId": 666,
+    "SourceTermYears": 10.0,
+    "Issuer": "HAINA INVESTMENT",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2022700226",
+      "Alias": "BC1HIT02",
+      "Type": "Bono",
+      "IssueDate": "2023-03-23",
+      "MaturityDate": "2033-03-23",
+      "CouponRate": 8.35,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-667",
+    "SourceId": 667,
+    "SourceTermYears": 10.0,
+    "Issuer": "HAINA INVESTMENT",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2022700325",
+      "Alias": "BC1HIT03",
+      "Type": "Bono",
+      "IssueDate": "2023-04-28",
+      "MaturityDate": "2033-04-28",
+      "CouponRate": 8.3,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-735",
+    "SourceId": 735,
+    "SourceTermYears": 7.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011751321",
+      "Alias": "BS6APA02",
+      "Type": "Bono",
+      "IssueDate": "2026-05-25",
+      "MaturityDate": "2033-05-25",
+      "CouponRate": 11.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-668",
+    "SourceId": 668,
+    "SourceTermYears": 10.0,
+    "Issuer": "HAINA INVESTMENT",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2022700416",
+      "Alias": "BC1HIT04",
+      "Type": "Bono",
+      "IssueDate": "2023-05-25",
+      "MaturityDate": "2033-05-25",
+      "CouponRate": 8.2,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-669",
+    "SourceId": 669,
+    "SourceTermYears": 10.0,
+    "Issuer": "CARIBE",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006302221",
+      "Alias": "BS3BCA02",
+      "Type": "Bono",
+      "IssueDate": "2023-10-11",
+      "MaturityDate": "2033-10-11",
+      "CouponRate": 11.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-670",
+    "SourceId": 670,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000601420",
+      "Alias": "BS4BPD02",
+      "Type": "Bono",
+      "IssueDate": "2023-10-31",
+      "MaturityDate": "2033-10-31",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-498",
+    "SourceId": 498,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005206722",
+      "Alias": "MH12034",
+      "Type": "Bono",
+      "IssueDate": "2019-01-11",
+      "MaturityDate": "2034-01-11",
+      "CouponRate": 11.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-654",
+    "SourceId": 654,
+    "SourceTermYears": 11.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005212019",
+      "Alias": "MH32024",
+      "Type": "Bono",
+      "IssueDate": "2023-02-10",
+      "MaturityDate": "2034-02-10",
+      "CouponRate": 13.625,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-689",
+    "SourceId": 689,
+    "SourceTermYears": 10.0,
+    "Issuer": "HAINA INVESTMENT",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2022700515",
+      "Alias": "BC1HIT05",
+      "Type": "Bono",
+      "IssueDate": "2024-02-16",
+      "MaturityDate": "2034-02-16",
+      "CouponRate": 8.15,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-701",
+    "SourceId": 701,
+    "SourceTermYears": 9.0,
+    "Issuer": "ASOC POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2011701128",
+      "Alias": "BS6APA01",
+      "Type": "Bono",
+      "IssueDate": "2025-02-24",
+      "MaturityDate": "2034-02-24",
+      "CouponRate": 11.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-690",
+    "SourceId": 690,
+    "SourceTermYears": 10.0,
+    "Issuer": "HAINA INVESTMENT",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2022700614",
+      "Alias": "BC1HIT06",
+      "Type": "Bono",
+      "IssueDate": "2024-03-01",
+      "MaturityDate": "2034-03-01",
+      "CouponRate": 8.1,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-692",
+    "SourceId": 692,
+    "SourceTermYears": 10.0,
+    "Issuer": "HAINA INVESTMENT",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2022700713",
+      "Alias": "BC1HIT07",
+      "Type": "Bono",
+      "IssueDate": "2024-05-28",
+      "MaturityDate": "2034-05-28",
+      "CouponRate": 8.05,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-691",
+    "SourceId": 691,
+    "SourceTermYears": 10.0,
+    "Issuer": "POPULAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2000601511",
+      "Alias": "BV1BPD01",
+      "Type": "Bono",
+      "IssueDate": "2024-05-28",
+      "MaturityDate": "2034-05-28",
+      "CouponRate": 9.85,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-648",
+    "SourceId": 648,
+    "SourceTermYears": 12.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005210922",
+      "Alias": "MH22034",
+      "Type": "Bono",
+      "IssueDate": "2022-06-10",
+      "MaturityDate": "2034-06-10",
+      "CouponRate": 13.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-693",
+    "SourceId": 693,
+    "SourceTermYears": 10.0,
+    "Issuer": "ENADOM",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2028900119",
+      "Alias": "BC1ENA01",
+      "Type": "Bono",
+      "IssueDate": "2024-09-12",
+      "MaturityDate": "2034-09-12",
+      "CouponRate": 7.9,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-702",
+    "SourceId": 702,
+    "SourceTermYears": 10.0,
+    "Issuer": "ENADOM",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2028900218",
+      "Alias": "BC1ENA02",
+      "Type": "Bono",
+      "IssueDate": "2024-10-11",
+      "MaturityDate": "2034-10-11",
+      "CouponRate": 7.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-703",
+    "SourceId": 703,
+    "SourceTermYears": 10.0,
+    "Issuer": "PROMERICA",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2003000620",
+      "Alias": "BS4PRO02",
+      "Type": "Bono",
+      "IssueDate": "2024-10-15",
+      "MaturityDate": "2034-10-15",
+      "CouponRate": 12.0,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-704",
+    "SourceId": 704,
+    "SourceTermYears": 10.0,
+    "Issuer": "RESERVAS",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2002500521",
+      "Alias": "BS2BR02",
+      "Type": "Bono",
+      "IssueDate": "2024-10-21",
+      "MaturityDate": "2034-10-21",
+      "CouponRate": 10.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-705",
+    "SourceId": 705,
+    "SourceTermYears": 10.0,
+    "Issuer": "ENADOM",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2028900317",
+      "Alias": "BC1ENA03",
+      "Type": "Bono",
+      "IssueDate": "2024-12-03",
+      "MaturityDate": "2034-12-03",
+      "CouponRate": 7.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-499",
+    "SourceId": 499,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005207316",
+      "Alias": "MH12035",
+      "Type": "Bono",
+      "IssueDate": "2020-01-05",
+      "MaturityDate": "2035-01-05",
+      "CouponRate": 10.875,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-626",
+    "SourceId": 626,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005207928",
+      "Alias": "COV2035",
+      "Type": "Bono",
+      "IssueDate": "2020-02-28",
+      "MaturityDate": "2035-02-28",
+      "CouponRate": 10.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-706",
+    "SourceId": 706,
+    "SourceTermYears": 10.0,
+    "Issuer": "ENADOM",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2028900416",
+      "Alias": "BC1ENA04",
+      "Type": "Bono",
+      "IssueDate": "2025-03-13",
+      "MaturityDate": "2035-03-13",
+      "CouponRate": 7.4,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-739",
+    "SourceId": 739,
+    "SourceTermYears": 11.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005213421",
+      "Alias": "MH22035",
+      "Type": "Bono",
+      "IssueDate": "2024-05-10",
+      "MaturityDate": "2035-05-10",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-717",
+    "SourceId": 717,
+    "SourceTermYears": 10.0,
+    "Issuer": "ALNAP",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2012503127",
+      "Alias": "BS3ALN01",
+      "Type": "Bono",
+      "IssueDate": "2025-05-22",
+      "MaturityDate": "2035-05-22",
+      "CouponRate": 12.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-671",
+    "SourceId": 671,
+    "SourceTermYears": 12.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECS48",
+      "Alias": "BSRD2035",
+      "Type": "Bono",
+      "IssueDate": "2023-09-15",
+      "MaturityDate": "2035-09-15",
+      "CouponRate": 11.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-461",
+    "SourceId": 461,
+    "SourceTermYears": 10.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECZ80",
+      "Alias": "BSRD2035",
+      "Type": "Bono",
+      "IssueDate": "2025-10-28",
+      "MaturityDate": "2035-10-28",
+      "CouponRate": 5.875,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-718",
+    "SourceId": 718,
+    "SourceTermYears": 10.0,
+    "Issuer": "CONSORCIO MACAO",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2009943013",
+      "Alias": "BC5CPM01",
+      "Type": "Bono",
+      "IssueDate": "2025-11-11",
+      "MaturityDate": "2035-11-11",
+      "CouponRate": 6.95,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-645",
+    "SourceId": 645,
+    "SourceTermYears": 15.0,
+    "Issuer": "TIDOM",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2018600117",
+      "Alias": "VT1TDH01",
+      "Type": "Bono",
+      "IssueDate": "2020-12-15",
+      "MaturityDate": "2035-12-15",
+      "CouponRate": 8.4,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-646",
+    "SourceId": 646,
+    "SourceTermYears": 15.0,
+    "Issuer": "TIDOM",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2018600216",
+      "Alias": "VT1TDH02",
+      "Type": "Bono",
+      "IssueDate": "2020-12-16",
+      "MaturityDate": "2035-12-16",
+      "CouponRate": 10.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-647",
+    "SourceId": 647,
+    "SourceTermYears": 15.0,
+    "Issuer": "TIDOM",
+    "Methodology": "Actual/360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2018600315",
+      "Alias": "VT1TDH03",
+      "Type": "Bono",
+      "IssueDate": "2020-12-16",
+      "MaturityDate": "2035-12-16",
+      "CouponRate": 12.5,
+      "Frequency": 12,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 10
+    }
+  },
+  {
+    "Id": "bcrd-736",
+    "SourceId": 736,
+    "SourceTermYears": 10.0,
+    "Issuer": "CARIBE",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006302429",
+      "Alias": "BS4BCA02",
+      "Type": "Bono",
+      "IssueDate": "2026-04-27",
+      "MaturityDate": "2036-04-27",
+      "CouponRate": 12.75,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-737",
+    "SourceId": 737,
+    "SourceTermYears": 10.0,
+    "Issuer": "CARIBE",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO2006302429",
+      "Alias": "BS4BCA01",
+      "Type": "Bono",
+      "IssueDate": "2026-04-27",
+      "MaturityDate": "2036-04-27",
+      "CouponRate": 12.75,
+      "Frequency": 4,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-724",
+    "SourceId": 724,
+    "SourceTermYears": 12.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "Bond": {
+      "ISIN": "USP3579ECV76",
+      "Alias": "BSRD2036",
+      "Type": "Bono",
+      "IssueDate": "2024-07-01",
+      "MaturityDate": "2036-06-01",
+      "CouponRate": 10.75,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-725",
+    "SourceId": 725,
+    "SourceTermYears": 12.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "Bond": {
+      "ISIN": "USP3579ECU93",
+      "Alias": "BSRD2036",
+      "Type": "Bono",
+      "IssueDate": "2024-07-01",
+      "MaturityDate": "2036-06-01",
+      "CouponRate": 6.6,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-642",
+    "SourceId": 642,
+    "SourceTermYears": 15.0,
+    "Issuer": "FID. LARIMAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "Bond": {
+      "ISIN": "DO2020300110",
+      "Alias": "FOVER1LAR01",
+      "Type": "Bono",
+      "IssueDate": "2021-12-29",
+      "MaturityDate": "2036-07-31",
+      "CouponRate": 5.15,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-643",
+    "SourceId": 643,
+    "SourceTermYears": 14.0,
+    "Issuer": "FID. LARIMAR",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "Bond": {
+      "ISIN": "DO2020300227",
+      "Alias": "FOVER1LAR02",
+      "Type": "Bono",
+      "IssueDate": "2022-02-22",
+      "MaturityDate": "2036-07-31",
+      "CouponRate": 5.05,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-623",
+    "SourceId": 623,
+    "SourceTermYears": 15.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014201128",
+      "Alias": "VF2RDV01",
+      "Type": "Bono",
+      "IssueDate": "2021-12-03",
+      "MaturityDate": "2036-12-03",
+      "CouponRate": 9.25,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-464",
+    "SourceId": 464,
+    "SourceTermYears": 12.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECY16",
+      "Alias": "BSDR2037",
+      "Type": "Bono",
+      "IssueDate": "2025-03-15",
+      "MaturityDate": "2037-03-15",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-465",
+    "SourceId": 465,
+    "SourceTermYears": 12.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECW59",
+      "Alias": "BSRD2037",
+      "Type": "Bono",
+      "IssueDate": "2025-03-15",
+      "MaturityDate": "2037-03-15",
+      "CouponRate": 6.95,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-466",
+    "SourceId": 466,
+    "SourceTermYears": 13.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005252528",
+      "Alias": "MH12038",
+      "Type": "Bono",
+      "IssueDate": "2025-07-04",
+      "MaturityDate": "2038-07-04",
+      "CouponRate": 10.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-676",
+    "SourceId": 676,
+    "SourceTermYears": 15.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014201227",
+      "Alias": "VF2RDV02",
+      "Type": "Bono",
+      "IssueDate": "2023-11-30",
+      "MaturityDate": "2038-11-30",
+      "CouponRate": 12.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-677",
+    "SourceId": 677,
+    "SourceTermYears": 15.0,
+    "Issuer": "RD VIAL",
+    "Methodology": "Actual/365",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1014201326",
+      "Alias": "VF2RDV03",
+      "Type": "Bono",
+      "IssueDate": "2024-05-15",
+      "MaturityDate": "2039-05-15",
+      "CouponRate": 11.75,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 6
+    }
+  },
+  {
+    "Id": "bcrd-500",
+    "SourceId": 500,
+    "SourceTermYears": 20.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005207415",
+      "Alias": "MH12040",
+      "Type": "Bono",
+      "IssueDate": "2020-01-06",
+      "MaturityDate": "2040-01-06",
+      "CouponRate": 11.375,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-577",
+    "SourceId": 577,
+    "SourceTermYears": 20.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005208025",
+      "Alias": "COV2040",
+      "Type": "Bono",
+      "IssueDate": "2020-02-28",
+      "MaturityDate": "2040-02-28",
+      "CouponRate": 10.875,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-578",
+    "SourceId": 578,
+    "SourceTermYears": 20.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005208124",
+      "Alias": "INF2040",
+      "Type": "Bono",
+      "IssueDate": "2020-02-28",
+      "MaturityDate": "2040-02-28",
+      "CouponRate": 10.875,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-595",
+    "SourceId": 595,
+    "SourceTermYears": 20.0,
+    "Issuer": "Hacienda",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005208322",
+      "Alias": "MHUS2040",
+      "Type": "Bono",
+      "IssueDate": "2020-07-24",
+      "MaturityDate": "2040-07-24",
+      "CouponRate": 6.75,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-604",
+    "SourceId": 604,
+    "SourceTermYears": 20.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECJ49",
+      "Alias": "BSRD2041",
+      "Type": "Bono",
+      "IssueDate": "2021-01-21",
+      "MaturityDate": "2041-01-21",
+      "CouponRate": 5.3,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-728",
+    "SourceId": 728,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005254128",
+      "Alias": "MH12041",
+      "Type": "Bono",
+      "IssueDate": "2026-03-10",
+      "MaturityDate": "2041-03-10",
+      "CouponRate": 12.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-734",
+    "SourceId": 734,
+    "SourceTermYears": 15.0,
+    "Issuer": "Hacienda",
+    "Methodology": "Actual/Actual",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "DO1005254219",
+      "Alias": "MH22041",
+      "Type": "Bono",
+      "IssueDate": "2026-05-29",
+      "MaturityDate": "2041-05-29",
+      "CouponRate": 12.0,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 9
+    }
+  },
+  {
+    "Id": "bcrd-711",
+    "SourceId": 711,
+    "SourceTermYears": 30.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579EAY34",
+      "Alias": "BSRD2044",
+      "Type": "Bono",
+      "IssueDate": "2014-04-30",
+      "MaturityDate": "2044-04-30",
+      "CouponRate": 7.45,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-600",
+    "SourceId": 600,
+    "SourceTermYears": 30.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579EAY34",
+      "Alias": "BSRD2044",
+      "Type": "Bono",
+      "IssueDate": "2014-04-30",
+      "MaturityDate": "2044-04-30",
+      "CouponRate": 7.45,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-583",
+    "SourceId": 583,
+    "SourceTermYears": 30.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579EBE60",
+      "Alias": "BSRD2045",
+      "Type": "Bono",
+      "IssueDate": "2015-01-27",
+      "MaturityDate": "2045-01-27",
+      "CouponRate": 6.85,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-601",
+    "SourceId": 601,
+    "SourceTermYears": 30.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579EBY25",
+      "Alias": "BSRD2048",
+      "Type": "Bono",
+      "IssueDate": "2018-02-15",
+      "MaturityDate": "2048-02-15",
+      "CouponRate": 6.5,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-602",
+    "SourceId": 602,
+    "SourceTermYears": 30.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECE51",
+      "Alias": "BSRD2049",
+      "Type": "Bono",
+      "IssueDate": "2019-06-05",
+      "MaturityDate": "2049-06-05",
+      "CouponRate": 6.4,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-467",
+    "SourceId": 467,
+    "SourceTermYears": 30.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECX33",
+      "Alias": "BSRD2055",
+      "Type": "Bono",
+      "IssueDate": "2025-02-24",
+      "MaturityDate": "2055-02-24",
+      "CouponRate": 7.15,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  },
+  {
+    "Id": "bcrd-603",
+    "SourceId": 603,
+    "SourceTermYears": 40.0,
+    "Issuer": "GlobalLink",
+    "Methodology": "ISMA-30-360",
+    "UnsupportedReason": null,
+    "Bond": {
+      "ISIN": "USP3579ECG00",
+      "Alias": "BSRD2060",
+      "Type": "Bono",
+      "IssueDate": "2020-01-30",
+      "MaturityDate": "2060-01-30",
+      "CouponRate": 5.875,
+      "Frequency": 2,
+      "Denomination": 1,
+      "Currency": null,
+      "CalculationMethod": 7
+    }
+  }
+]
