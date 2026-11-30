@@ -1,176 +1,112 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
-  <title>ValoresRD</title>
-  
-  <link href="js/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    
-  <link href="css/lux.min.css" rel="stylesheet">
-
-  <link href="css/vrd.css" rel="stylesheet">    
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Calculadora de precios, rendimientos y flujos de bonos de la República Dominicana.">
+  <meta name="theme-color" content="#172c3c">
+  <title>ValoresRD · Calculadora de bonos</title>
+  <link href="css/vrd.css" rel="stylesheet">
 </head>
-
 <body>
-  
-  <nav class="navbar navbar-expand-lg navbar-dark fixed-top bluetheme">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">ValoresRD</a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive"
-        aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ml-auto">          
-          <li class="nav-item">
-            <a class="nav-link" href="#" id="contactLink">Contacto</a>
-          </li>
-        </ul>
-      </div>
+  <a class="skip-link" href="#calculationForm">Ir a la calculadora</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="./" aria-label="ValoresRD, inicio">
+        <svg width="27" height="27" viewBox="0 0 27 27" fill="none" aria-hidden="true"><path d="M3 5h5l5.5 16L19 5h5" stroke="currentColor" stroke-width="2"/><path d="M3 21h5M19 21h5" stroke="currentColor" stroke-width="2"/></svg>
+        <span>Valores<span class="brand-rd">RD</span></span>
+      </a>
+      <nav aria-label="Principal">
+        <a class="nav-current" href="#mainSection" aria-current="page">Calculadora</a>
+        <button id="aboutButton" type="button">Acerca del proyecto</button>
+      </nav>
     </div>
-  </nav>
-    
-  <div class="container" id="pageBody">
-    <div id="splashscreen">
-        <div class="preloader-2">
-            <span class="line line-1"></span>
-            <span class="line line-2"></span>
-            <span class="line line-3"></span>
-            <span class="line line-4"></span>
-            <span class="line line-5"></span>
-            <span class="line line-6"></span>
-            <span class="line line-7"></span>
-            <span class="line line-8"></span>
-            <span class="line line-9"></span>
-            <div>ValoresRD</div>
+  </header>
+
+  <main class="workspace">
+    <div class="page-heading">
+      <div><p class="eyebrow">Renta fija / República Dominicana</p><h1>Calculadora de bonos</h1><p class="intro">Precio, rendimiento y flujos de un instrumento, en un solo lugar.</p></div>
+      <div class="catalog-label"><span class="status-dot" aria-hidden="true"></span><span id="catalogCount">Cargando catálogo</span></div>
+    </div>
+    <div id="wasm-app" class="runtime-status" role="status" aria-live="polite">Cargando el motor de cálculo…</div>
+    <noscript><p class="notice">Activa JavaScript para ejecutar esta calculadora en tu navegador.</p></noscript>
+
+    <div class="desk">
+      <section id="mainSection" class="panel instrument-panel" aria-labelledby="instrumentHeading">
+        <div class="panel-heading"><h2 id="instrumentHeading">Instrumento</h2><span class="section-note">Parámetros de cálculo</span></div>
+        <form id="calculationForm">
+          <fieldset id="calculatorFields" disabled>
+            <legend class="sr-only">Selecciona el instrumento y los valores de la operación</legend>
+            <div class="field"><label for="emisorDrop">Emisor</label><select id="emisorDrop" required><option value="">Cargando…</option></select></div>
+            <div class="field"><label for="titulo">Título <span class="label-detail">ISIN</span></label><select id="titulo" required><option value="">Cargando…</option></select></div>
+            <div class="field"><label for="fechaPicker">Fecha de liquidación</label><input type="date" id="fechaPicker" required aria-describedby="dateHelp"><p class="field-help" id="dateHelp">Elige una fecha dentro de la vigencia del bono.</p></div>
+            <div class="field"><label for="valorNominalInput">Valor nominal <span class="label-detail" id="nominalCurrency">DOP</span></label><input type="number" id="valorNominalInput" value="100000" min="10000" step="10000" required aria-describedby="nominalHelp"><p class="field-help" id="nominalHelp">En múltiplos de la denominación del instrumento.</p></div>
+            <fieldset class="calculation-modes">
+              <legend>Calcular a partir de</legend>
+              <div class="mode-row"><label for="tasaRadio"><input type="radio" name="metodo" id="tasaRadio" value="tasa" checked>Rendimiento</label><div class="mode-value"><input aria-label="Rendimiento anual, porcentaje" type="number" id="tasaInput" value="10" min="0.000001" max="100" step="any" required><span aria-hidden="true">%</span></div></div>
+              <div class="mode-row"><label for="precio_limpioRadio"><input type="radio" name="metodo" id="precio_limpioRadio" value="precio_limpio">Precio limpio</label><div class="mode-value"><input aria-label="Precio limpio, porcentaje" type="number" id="precio_limpioInput" value="100" min="0.000001" step="any" disabled><span aria-hidden="true">%</span></div></div>
+              <div class="mode-row"><label for="valor_transadoRadio"><input type="radio" name="metodo" id="valor_transadoRadio" value="valor_transado">Valor transado</label><div class="mode-value"><input aria-label="Valor transado en la moneda del bono" type="number" id="valor_transadoInput" value="100000" min="0.000001" step="any" disabled><span class="amount-unit" aria-hidden="true">$</span></div></div>
+            </fieldset>
+            <button type="submit" class="primary-button" id="calcularButton"><span id="calculateLabel">Calcular valoración</span><span aria-hidden="true">↗</span></button>
+          </fieldset>
+          <p id="status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="panel-footnote">Catálogo histórico. Los precios se calculan para la fecha seleccionada.</div>
+      </section>
+
+      <div class="valuation-column">
+        <section class="panel bond-sheet" aria-labelledby="bondHeading">
+          <div class="bond-sheet-top"><span class="eyebrow" id="bondIssuer">Ficha del instrumento</span><span class="currency-label" id="bondCurrency">—</span></div>
+          <h2 id="bondHeading">Selecciona un bono</h2>
+          <p id="bondDescription" class="bond-description">Consulta sus condiciones y calcula una valoración.</p>
+          <dl class="bond-facts">
+            <div><dt>Tasa cupón</dt><dd id="bondCoupon">—</dd></div>
+            <div><dt>Emisión</dt><dd id="bondIssue">—</dd></div>
+            <div><dt>Vencimiento</dt><dd id="bondMaturity">—</dd></div>
+            <div><dt>Pagos por año</dt><dd id="bondFrequency">—</dd></div>
+          </dl>
+        </section>
+
+        <section class="panel empty-state" id="emptyState" aria-labelledby="emptyHeading">
+          <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true"><rect x="9" y="5" width="24" height="32" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M15 13h12M15 20h4m4 0h4M15 26h4m4 0h4" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h2 id="emptyHeading">La valoración empieza aquí</h2>
+          <p>Revisa los parámetros del instrumento y selecciona <strong>Calcular valoración</strong> para ver sus resultados y flujos.</p>
+          <span class="empty-caption">Precios · Rendimiento · Intereses acumulados</span>
+        </section>
+        <div id="loaderDiv" class="panel calculation-progress" role="status" hidden><span class="spinner" aria-hidden="true"></span>Calculando valoración…</div>
+
+        <section id="ResultsSection" aria-label="Valoración">
+          <div class="panel" id="ResultsContent" hidden>
+            <div class="panel-heading result-heading"><div><p class="eyebrow">Resultado del cálculo</p><h2>Valoración</h2></div><button class="text-button" id="pagosButton" type="button">Ver flujos <span aria-hidden="true">↓</span></button></div>
+            <p id="valuationDate" class="valuation-date"></p>
+            <dl class="key-metrics" id="keyMetrics"></dl>
+            <details class="valuation-details"><summary>Detalle de valoración <span aria-hidden="true">+</span></summary><div id="ResultsDiv"></div></details>
           </div>
-    </div>
-  </div>  
-  <section class="greybkgd initialHidden" id="mainSection" hidden>
-    <div class="container">    
-    <div class="row initialHidden" id="mainContent" hidden>
-      <div class="offset-lg-2 offset-md-2 col-lg-8 col-md-8 col-sm-12 col-xs-12" id="firstColumn">
-        <div class="card h-100">
-          <div class="card-body text-primary">
-            <br>
-            <h4 class="card-title">Instrumento</h4><p id="status" role="status" aria-live="polite"></p>
-            <div>
-              <div>
-                <label for="emisorDrop" class="show-inline">Emisor</label>
-                <select autocomplete="off" class="show-inline inputs-inline" id="emisorDrop" disabled required>
-                  <option id="emisorPlaceHolder" disabled selected>Cargando</option>
-                  <option id="central">Banco Central</option>
-                  <option id="hacienda">Ministerio de Hacienda</option>
-                </select>
-              </div>
-              <br>
-              <div>
-                <label for="titulo" class="show-inline">Título</label>
-                <select autocomplete="off" class="show-inline inputs-inline" id="titulo" disabled required>
-                  <option id="tituloPlaceHolder" disabled selected>Cargando</option>
-                </select>
-              </div>
-              <br>
-              <div>
-                <label for="fechaPicker" class="show-inline">Fecha</label>
-                <input class="show-inline inputs-inline" type="date" id="fechaPicker">
-              </div>
-              <br>
-              <div>
-                <label for="valorNominalInput" class="show-inline">Valor Nominal</label>
-                <input autocomplete="off" type="number" id="valorNominalInput" class="show-inline inputs-inline" name="valor_nominal" min="10000" step="10000" style="text-align: right">
-              </div>
-              <br>
-              <div>
-                <h4 class="card-title" id="calcularHeading">Calcular por:</h4>
-              </div>
-                <div>
-                  <form>
-                    <label class="userRadio"><input type="radio" name="metodo" id="tasaRadio" value="tasa" checked="checked"> Tasa</label>
-                    <input autocomplete="off" class="userInput" type="number" id="tasaInput" min="0" max="50" step="0.01">
-                    <br>
-                    <br>
-                    <label class="userRadio"><input type="radio" name="metodo" id="precio_limpioRadio" value="precio_limpio"> Precio Limpio</label>                    
-                    <input autocomplete="off" class="userInput" type="number" id="precio_limpioInput" min="70" max="199" step="1" disabled>
-                    <br>
-                    <br>
-                    <label class="userRadio"><input type="radio" name="metodo" id="valor_transadoRadio" value="valor_transado"> Valor Transado</label>
-                    <input autocomplete="off" class="userInput" type="number" id="valor_transadoInput" min="0" step="1" disabled>  
-                  </form>                  
-                </div>              
-              <br>
-              <div>
-                <button autocomplete="off" type="button" class="btn btn-block bluetheme" id="calcularButton" disabled>Calcular</button>
-              </div>
-            </div>
+        </section>
+
+        <section id="tableSection" aria-label="Flujos de pago">
+          <div class="panel" id="tableContent" hidden>
+            <div class="panel-heading"><div><h2>Flujos de pago</h2><p class="section-note" id="paymentCount"></p></div><button id="exportPayments" class="text-button" type="button">Descargar CSV <span aria-hidden="true">↓</span></button></div>
+            <div id="TableDiv" class="table-scroll" role="region" aria-label="Tabla de flujos, desplazable horizontalmente" tabindex="0"></div>
+            <div class="table-footnote">Montos en <span id="paymentCurrency">DOP</span>. Incluye cupones y amortización de capital.</div>
           </div>
-        </div>
-      </div>      
-  </div>
-</div>
-</section>
-
-<section class="greybkgd" id="ResultsSection">
-  <div class="container">
-      <div class="row" id="loaderDiv" hidden>
-          <div class="loader" id="loader"></div>
-      </div>
-  <div class="row" id="ResultsContent" hidden>
-    <div class="offset-lg-2 offset-md-2 col-lg-8 col-md-8 col-sm-12 col-xs-12 calculationResults" id="ResultsColumn">
-      <div class="card h-100">
-        <div class="card-body text-primary">
-          <h4 class="card-title">Resultados</h4>          
-          <div id="ResultsDiv">              
-          </div>
-          <div class="hidden-lg hidden-md">
-              <button type="button" class="btn bluetheme btn-block" id="pagosButton" hidden>Tabla de Pagos</button>
-          </div>
-        </div>
+        </section>
       </div>
     </div>
-  </div>
-</div>
-</section>
+    <p class="historical-note"><strong>Una herramienta, un archivo histórico.</strong> Este proyecto conserva las convenciones del motor original. No representa cotizaciones actuales ni asesoría financiera.</p>
+  </main>
+  <footer class="site-footer"><span>ValoresRD <span class="footer-separator">/</span> Desde 2018</span><span>Bonos de la República Dominicana</span></footer>
 
-<section class="greybkgd" id="tableSection">
-  <div class="container">
-    
-    <div class="row" id="tableContent" hidden>
-      <div class="offset-lg-2 offset-md-2 col-lg-8 col-md-8 col-sm-12 col-xs-12 calculationResults" id="tableColumn">
-          <div class="card h-100">
-              <div class="card-body text-primary">
-                <h4 class="card-title">Pagos</h4>
-                  <div id="TableDiv" class="table-responsive">
-                  </div>
-                  <br>
-                  <div class="hidden-lg hidden-md">
-                      <button type="button" class="btn bluetheme btn-block returnButton" hidden>Volver</button>
-                  </div>                                    
-              </div>
-              <div class="hidden-lg hidden-md">
-                  <button type="button" class="btn bluetheme btn-block returnButton" hidden>Volver</button>
-              </div>
-      </div>
-      </div>
-
-    </div>
-    
-  </div>
-</section>  
-
-  
-  <footer class="py-5 bluetheme initialHidden" hidden>
-    <div class="container-fluid">
-      <p class="m-0 text-center text-white">Copyright &copy; ValoresRD.net 2018</p>
-    </div>
-    
-  </footer>
-
-  <script src="app.js"></script></body>
+  <dialog id="aboutDialog" aria-labelledby="aboutHeading">
+    <div class="dialog-heading"><h2 id="aboutHeading">Acerca de ValoresRD</h2><button id="closeAbout" class="text-button" type="button" aria-label="Cerrar">Cerrar ×</button></div>
+    <p>Un proyecto de C# nacido en 2018 para facilitar la valoración de bonos de la República Dominicana. Se diseñó como una alternativa asequible para firmas que necesitaban valorar sus títulos sin una suscripción a Bloomberg Terminal.</p>
+    <p>Esta edición recupera el motor original y un catálogo histórico de 70 instrumentos. Los cálculos se ejecutan en tu navegador.</p>
+    <p>El motor conserva limitaciones conocidas, especialmente en amortizaciones y algunos métodos de rendimiento y duración. Consulta la documentación antes de interpretar sus resultados.</p>
+    <a class="source-link" href="https://github.com/0xLR/valoresrd" target="_blank" rel="noopener noreferrer">Código y metodología en GitHub ↗</a>
+  </dialog>
+  <script src="app.js"></script>
+  <script src="_framework/blazor.webassembly.js" autostart="false"></script>
+  <script>Blazor.start().catch(() => valoresrd.fail('No se pudo iniciar WebAssembly. Recarga la página o prueba con un navegador actualizado.'));</script>
+</body>
 </html>
-

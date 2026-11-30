@@ -1,0 +1,20 @@
+@using Microsoft.JSInterop
+@using ValoresRD.Models
+@inject HttpClient Http
+@inject IJSRuntime JS
+
+@code {
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!firstRender) return;
+        try
+        {
+            Utility.LoadJson(await Http.GetStringAsync("data/bonds.json"));
+            await JS.InvokeVoidAsync("valoresrd.initialize", Utility.Catalog);
+        }
+        catch (Exception)
+        {
+            await JS.InvokeVoidAsync("valoresrd.fail", "No se pudo cargar el catálogo. Recarga la página para volver a intentar.");
+        }
+    }
+}

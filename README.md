@@ -2,9 +2,11 @@
 
 ValoresRD is a C# calculator for bonds issued in the Dominican Republic. Originally built around 2018, it was designed to give trading firms an affordable alternative to subscribing to Bloomberg Terminal solely to compute valuations of securities in their portfolios. It calculates prices, yields, accrued interest, and payment cash flows for supported bond conventions.
 
-The original application used ASP.NET Web API on .NET Framework 4.6.1, SQL Server, and a separately hosted PHP frontend. This restored edition runs as a single ASP.NET Core application with a historical JSON catalog. The frontend reuses the original HTML layout, Bootstrap/Lux theme, custom CSS, calculation radio buttons, and results tables, connected to the new API through plain JavaScript. Original analytics and obsolete remote API calls are omitted. The historical calculation engine is preserved, with its limitations documented below.
+The original application used ASP.NET Web API on .NET Framework 4.6.1, SQL Server, and a separately hosted PHP frontend. This restored edition is a standalone **Blazor WebAssembly** app: the C# calculator runs in the browser and reads a static JSON bond catalog. No valuation API or database is required. The redesigned Spanish-language interface keeps the original three calculation modes and complete results, with a responsive instrument panel, bond summary, valuation highlights, and exportable payment tables. A small JavaScript bridge calls the C# adapter directly. Original analytics and obsolete remote API calls are omitted. The historical calculation engine is unchanged, with its limitations documented below.
 
-## Screenshots
+## Original interface screenshots
+
+These screenshots document the restored legacy interface before its visual redesign. The current interface uses the same calculation engine and data.
 
 Select a Dominican bond, settlement date, nominal amount, and calculation input.
 
@@ -20,13 +22,46 @@ Inspect the payment schedule and present value of each cash flow.
 
 ## Run locally
 
-Install the .NET 8 SDK, then run from the repository root:
+Install the **.NET 10 SDK**, then run from the repository root:
 
 ```sh
 dotnet run --project src/ValoresRD --urls http://localhost:8080
 ```
 
-Open http://localhost:8080. No database, credentials, PHP, or external NuGet packages are required.
+Open http://localhost:8080 and wait for the WebAssembly runtime and catalog to load. The local development server only serves files; all valuations run in your browser. Stop it with Ctrl+C. The first build restores the Microsoft Blazor packages.
+
+On this Windows checkout, a project-local .NET 10 SDK is available in the ignored `artifacts/sdk/dotnet/` folder. If your system `dotnet` is still version 8, use this PowerShell helper instead:
+
+```powershell
+./tools/Start-Local.ps1
+```
+
+The helper uses that local SDK when present, otherwise the installed .NET 10 SDK. No database, credentials, PHP, or server-side .NET runtime is needed by visitors. A current browser with JavaScript and WebAssembly enabled is required.
+
+### Validate locally
+
+```powershell
+./tools/Test-Smoke.ps1
+# With the local preview running, also check its static resources:
+./tools/Test-Smoke.ps1 -BaseUrl http://localhost:8080
+```
+
+The checks run the same C# adapter against all 70 bonds and all three calculation modes under English and Spanish cultures. They verify round trips, payment tables, invalid inputs, a recorded pre-WASM result, and the engine's source fingerprint. These .NET checks do not replace testing the page in an actual browser. In the browser, try both issuers and all three modes; after initial loading, calculations should make no API requests. `CalcBond.cs` remains unchanged, including its known numerical limitations.
+
+If Node.js 22 or later is installed, `node --test tests/frontend.test.cjs` checks UI state transitions, denomination steps, C# call parameters, error recovery, and CSV export using a small DOM test double. It does not verify visual layout or native browser behavior.
+
+### Static publish and later GitHub Pages deployment
+
+```powershell
+# Preview at a domain root:
+./tools/Publish-Static.ps1
+# Prepare for the GitHub project URL /valoresrd/:
+./tools/Publish-Static.ps1 -BasePath /valoresrd/
+```
+
+The deployable files are in `artifacts/site/wwwroot/`. Serve this directory over HTTP rather than opening `index.html` as a local file. The script changes the **published** base URL and creates `.nojekyll`; it does not deploy, push, enable Pages, or change the source base URL. This app has no client-side routes requiring a Pages 404 workaround. GitHub Pages setup is deferred until the local browser version has been reviewed.
+
+Publishing is deliberately untrimmed to retain the legacy engine's `DataTable` behavior and JSON serialization. This increases the initial download; AOT and trimming can be investigated separately after browser validation. The interface uses system fonts and local styles, with no external font or UI-library requests.
 
 ## Containers
 
@@ -36,11 +71,13 @@ With Docker running in Linux container mode:
 docker compose up --build
 ```
 
-Open http://localhost:8080. The runtime runs as the image's unprivileged `app` user. Alternatively, open this folder in VS Code with Dev Containers, choose **Reopen in Container**, and run the local command above. The dev container forwards port 8080.
+Open http://localhost:8080. The container builds the WebAssembly app with .NET 10 and serves the published static files using unprivileged Nginx; there is no running C# backend. Alternatively, open this folder in VS Code with Dev Containers, choose **Reopen in Container**, and run the local command above. The dev container forwards port 8080. Docker execution has not been verified in this environment.
 
 ## Historical data and compatibility
 
-The frontend starts with a historical settlement date and adjusts it for the selected bond. API inputs must fall strictly between issue and maturity; nominal amounts must be positive denomination multiples. Yield input is expressed as a percentage and currently limited to `(0, 100]`. Price input is a percentage; transaction value is a currency amount.
+The catalog contains 49 Banco Central and 21 Hacienda bonds in `src/ValoresRD/wwwroot/data/bonds.json`. To regenerate it from the original BondImporter XML exports, use `./tools/Import-Bonds.ps1 -SourceDirectory '/path/to/BondImporter'`. Reload the browser after importing.
+
+The frontend starts with a historical settlement date and adjusts it for the selected bond. Calculator inputs must fall strictly between issue and maturity; nominal amounts must be positive denomination multiples. Yield input is expressed as a percentage and currently limited to `(0, 100]`. Price input is a percentage; transaction value is a currency amount.
 
 These are historical demonstration data, not current market prices or financial advice. Calculations have not been independently certified. Extreme price or transaction-value inputs can exceed the legacy solver's numerical capabilities.
 
@@ -76,7 +113,7 @@ The issuer's name does not select a unique formula: `CalculationMethod` does. Th
 | --- | --- | --- | --- |
 | 1 | Banco Central Actual/Actual, paired periods | $Nc\,d_i/B_i$ | Sum of actual days in the paired coupon periods |
 | 2 | Banco Central Actual/Actual, calendar rule | $Nc\,d_i/B_i$ | 365 or 366 under the legacy leap-year rule below |
-| 3 | Historical Hacienda convention | Not independently implemented in this engine | API maps to method 4 |
+| 3 | Historical Hacienda convention | Not independently implemented in this engine | Adapter maps to method 4 |
 | 4 | Hacienda Actual/Actual | $Nc\,d_i/B_i$ | 365 or 366 under the Hacienda rule below |
 | 5 | Banco Central ICMA branch | $Nc/m$ | Paired-period denominator, although coupons and accrual use $m$ directly |
 | 6 | Actual/365 branch | $Nc\,d_i/365$ | 365 |
@@ -167,7 +204,7 @@ Use $q=6$ for methods 4 and 8, and $q=10$ for all other methods.
 
 Six decimal places in a **price ratio** correspond to four decimal places in the displayed percentage price.
 
-For calculation by yield, the API also preserves `SetBCPrecioLimpio`: it recalculates a shallow clone with $N=10^9$ and copies back only $p_c$. Despite its name, the original call applies to every method. Because accrued interest is rounded to cents, this normalization can make the returned clean price differ slightly from $(V-A)/N$ at the user's nominal amount.
+For calculation by yield, the adapter also preserves `SetBCPrecioLimpio`: it recalculates a shallow clone with $N=10^9$ and copies back only $p_c$. Despite its name, the original call applies to every method. Because accrued interest is rounded to cents, this normalization can make the returned clean price differ slightly from $(V-A)/N$ at the user's nominal amount.
 
 ### Yield from clean price or transaction value
 
@@ -239,9 +276,10 @@ This is not the standard present-value-weighted time-to-payment definition of Ma
 ## Layout
 
 ```text
-src/ValoresRD/           ASP.NET Core host, original C# engine and models
-src/ValoresRD/Data/      Historical JSON catalog
-src/ValoresRD/wwwroot/   Static single-page frontend
-tools/                  XML import and smoke checks
+src/ValoresRD/           Blazor WebAssembly bootstrap, C# adapter, original engine and models
+src/ValoresRD/wwwroot/   Original static frontend and WebAssembly startup
+src/ValoresRD/wwwroot/data/ Historical JSON catalog
+tests/ValoresRD.Checks/  C# integration and regression checks
+tools/                  Local preview, static publish, XML import, and checks
 .devcontainer/          Linux development environment
 ```

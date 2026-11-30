@@ -9,10 +9,10 @@ public static class Utility
     public static string ErrorMessage { get; set; }
     public static List<CatalogBond> Catalog { get; private set; } = new();
 
-    public static void Load(string directory)
+    public static void LoadJson(string json)
     {
         Catalog = JsonSerializer.Deserialize<List<CatalogBond>>(
-            File.ReadAllText(Path.Combine(directory, "bonds.json")));
+            json);
         AllBonds = Catalog.Select(c => c.Bond).ToList();
     }
 }
