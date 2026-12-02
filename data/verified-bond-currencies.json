@@ -1,0 +1,202 @@
+[
+  {
+    "ISIN": "DO1014200112",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014200211",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014201029",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014200922",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014200823",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014200724",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014200328",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014200526",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014200427",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014200625",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO2020200120",
+    "Issuer": "FID BONA CAPITAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://popularenlinea.com/Personas/Documents/Fiduciaria/Fideicomiso-Bona-Capital/2024/simv-%20pago%20derechos%20-%20febrero%202024-%20Firmado.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "USP3579ECQ81",
+    "Issuer": "GlobalLink",
+    "Currency": "DOP",
+    "SourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "USP3579ECS48",
+    "Issuer": "GlobalLink",
+    "Currency": "DOP",
+    "SourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "USP3579ECZ80",
+    "Issuer": "GlobalLink",
+    "Currency": "USD",
+    "SourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO2018600117",
+    "Issuer": "TIDOM",
+    "Currency": "DOP",
+    "SourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO186",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": true
+  },
+  {
+    "ISIN": "DO2018600216",
+    "Issuer": "TIDOM",
+    "Currency": "DOP",
+    "SourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO186",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": true
+  },
+  {
+    "ISIN": "DO2018600315",
+    "Issuer": "TIDOM",
+    "Currency": "DOP",
+    "SourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO186",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": true
+  },
+  {
+    "ISIN": "USP3579ECV76",
+    "Issuer": "GlobalLink",
+    "Currency": "DOP",
+    "SourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "USP3579ECU93",
+    "Issuer": "GlobalLink",
+    "Currency": "USD",
+    "SourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO2020300110",
+    "Issuer": "FID. LARIMAR",
+    "Currency": "USD",
+    "SourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO203",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": true
+  },
+  {
+    "ISIN": "DO2020300227",
+    "Issuer": "FID. LARIMAR",
+    "Currency": "USD",
+    "SourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO203",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": true
+  },
+  {
+    "ISIN": "DO1014201128",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://cdnefidureservaspeastus.azureedge.net/fiduciaria/media/le3j50o5/informe-tenedores_junio_2026-sivfop-003-copia.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "USP3579ECY16",
+    "Issuer": "GlobalLink",
+    "Currency": "DOP",
+    "SourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014201227",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://cdnefidureservaspeastus.azureedge.net/fiduciaria/media/le3j50o5/informe-tenedores_junio_2026-sivfop-003-copia.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  },
+  {
+    "ISIN": "DO1014201326",
+    "Issuer": "RD VIAL",
+    "Currency": "DOP",
+    "SourceUrl": "https://cdnefidureservaspeastus.azureedge.net/fiduciaria/media/le3j50o5/informe-tenedores_junio_2026-sivfop-003-copia.pdf",
+    "VerifiedOn": "2026-12-02",
+    "RequiresPrincipalSchedule": false
+  }
+]

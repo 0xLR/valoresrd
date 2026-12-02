@@ -77,19 +77,80 @@ test('catalog, issuer changes, metadata and denomination alignment', async () =>
   const ui = setup();
   assert.equal(ui.get('calculatorFields').disabled, false);
   assert.equal(ui.get('catalogCount').textContent, '235 instrumentos · catálogo BCRD');
-  assert.equal(ui.get('valorNominalInput').min, 1);
-  assert.equal(ui.get('valorNominalInput').step, 1);
+  assert.equal(ui.get('emisorDrop').value, 'BCRD');
+  ui.get('titulo').value=ui.catalog.find(entry=>entry.offeringTerms)?.id;
+  await ui.get('titulo').fire('change');
+  assert.equal(ui.get('valorNominalInput').min, 10000);
+  assert.equal(ui.get('valorNominalInput').step, 10000);
   const selected=ui.catalog.find(entry=>entry.id === ui.get('titulo').value);
   assert.equal(ui.get('bondHeading').textContent, selected.bond.alias);
   assert.equal(ui.get('emisorDrop').value, 'BCRD');
   assert(ui.get('titulo').children.every(option => option.textContent.includes(ui.catalog.find(e=>e.id === option.value).bond.maturityDate.slice(0,4))), 'Maturity year missing from title options');
-  assert.equal(ui.get('bondCurrency').textContent, 'Moneda no informada');
+  assert.equal(ui.get('bondCurrency').textContent, 'DOP');
+  assert.equal(ui.get('offeringSummary').hidden, false);
+  assert(ui.get('nominalHelp').textContent.includes('1,000,000'));
+  assert(ui.get('nominalHelp').textContent.includes('no límite de valoración'));
+  assert.equal(ui.get('offeringName').textContent, selected.offeringTerms.emissionName);
   ui.get('emisorDrop').value = 'Hacienda';
   await ui.get('emisorDrop').fire('change');
   assert.equal(ui.get('titulo').children.length, 31);
   assert.equal(ui.get('valorNominalInput').min, 1);
   assert.equal(ui.get('valorNominalInput').step, 1);
+  assert.equal(ui.get('offeringSummary').hidden, true);
+  const hacienda=ui.catalog.find(entry=>entry.id === ui.get('titulo').value);
+  assert.equal(ui.get('bondCurrency').textContent, hacienda.bond.alias.includes('MHUS') ? 'USD' : 'DOP');
   assert.equal(ui.get('valorNominalInput').value % ui.get('valorNominalInput').step, 0);
+});
+
+test('Hacienda names select USD for MHUS and DOP otherwise', async () => {
+  const ui=setup();
+  ui.get('emisorDrop').value='Hacienda';
+  await ui.get('emisorDrop').fire('change');
+  const seen=new Set();
+  for (const entry of ui.catalog.filter(entry=>entry.issuer === 'Hacienda')) {
+    ui.get('titulo').value=entry.id;
+    await ui.get('titulo').fire('change');
+    const expected=entry.bond.alias.includes('MHUS') ? 'USD' : 'DOP';
+    seen.add(expected);
+    assert.equal(ui.get('bondCurrency').textContent,expected);
+    assert.equal(ui.get('nominalCurrency').textContent,expected);
+    assert.equal(ui.get('offeringSummary').hidden,true);
+  }
+  assert.equal(seen.size,2);
+});
+
+test('confirmed USD currencies do not imply offering terms or unblock REMIX', async () => {
+  const ui=setup();
+  for (const issuer of ['CEPM', 'EGE ITABO', 'ENADOM', 'HAINA INVESTMENT', 'REMIX', 'CONSORCIO MACAO']) {
+    ui.get('emisorDrop').value=issuer;
+    await ui.get('emisorDrop').fire('change');
+    const expected=issuer === 'CONSORCIO MACAO' ? 'DOP' : 'USD';
+    assert.equal(ui.get('bondCurrency').textContent,expected);
+    assert.equal(ui.get('offeringSummary').hidden,true);
+    assert.equal(ui.get('valorNominalInput').step,1);
+    assert(ui.get('nominalHelp').textContent.includes('no informa denominación mínima'));
+    if (issuer === 'REMIX') assert.equal(ui.get('calcularButton').disabled,true);
+  }
+});
+
+test('verified emissions show sourced currencies and principal schedules stay blocked', async () => {
+  const ui=setup();
+  const verified=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/verified-bond-currencies.json'),'utf8'));
+  for (const evidence of verified) {
+    ui.get('emisorDrop').value=evidence.Issuer;
+    await ui.get('emisorDrop').fire('change');
+    ui.get('titulo').value=ui.catalog.find(entry=>entry.bond.iSIN === evidence.ISIN).id;
+    await ui.get('titulo').fire('change');
+    assert.equal(ui.get('bondCurrency').textContent,evidence.Currency);
+    assert.equal(ui.get('nominalCurrency').textContent,evidence.Currency);
+    assert.equal(ui.get('offeringSummary').hidden,true);
+    if(evidence.RequiresPrincipalSchedule) {
+      assert.equal(ui.get('calcularButton').disabled,true);
+      assert(ui.get('bondNotice').textContent.includes('amortizaciones'));
+    }
+  }
+  assert.equal(ui.catalog.filter(entry=>!entry.bond.currency).length,18);
+  assert(ui.catalog.filter(entry=>!entry.bond.currency).every(entry=>entry.issuer === 'GlobalLink'));
 });
 
 test('unverified irregular schedules are visible but cannot be calculated', async () => {

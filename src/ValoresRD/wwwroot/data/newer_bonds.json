@@ -5,6 +5,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECD78",
@@ -25,6 +27,8 @@
     "SourceTermYears": 2.5,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002227929",
@@ -35,7 +39,7 @@
       "CouponRate": 8.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -45,6 +49,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "PROMERICA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2003000125",
@@ -55,7 +61,7 @@
       "CouponRate": 10.85,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -65,6 +71,8 @@
     "SourceTermYears": 3.0,
     "Issuer": "PARVAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006804515",
@@ -75,7 +83,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -85,6 +93,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011700823",
@@ -95,7 +105,7 @@
       "CouponRate": 8.9373,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -105,6 +115,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011700625",
@@ -115,7 +127,7 @@
       "CouponRate": 8.9373,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -125,6 +137,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011700724",
@@ -135,7 +149,7 @@
       "CouponRate": 8.9373,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -145,6 +159,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011700427",
@@ -155,7 +171,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -165,6 +181,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011700328",
@@ -175,7 +193,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -185,6 +203,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011700526",
@@ -195,7 +215,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -205,6 +225,8 @@
     "SourceTermYears": 3.0,
     "Issuer": "PARVAL",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006804614",
@@ -215,7 +237,7 @@
       "CouponRate": 10.0,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -225,6 +247,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011700922",
@@ -235,7 +259,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -245,6 +269,8 @@
     "SourceTermYears": 10.5,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005205310",
@@ -255,7 +281,7 @@
       "CouponRate": 11.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -265,6 +291,8 @@
     "SourceTermYears": 5.0,
     "Issuer": "ALPHA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2012601822",
@@ -275,7 +303,7 @@
       "CouponRate": 5.5,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -285,6 +313,8 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002223324",
@@ -295,7 +325,7 @@
       "CouponRate": 6.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -305,6 +335,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000600620",
@@ -315,7 +347,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -325,6 +357,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000600521",
@@ -335,7 +369,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -345,6 +379,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000600422",
@@ -355,7 +391,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -365,6 +401,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000600323",
@@ -375,7 +413,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -385,6 +423,8 @@
     "SourceTermYears": 10.5,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005205419",
@@ -395,7 +435,7 @@
       "CouponRate": 11.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -405,17 +445,35 @@
     "SourceTermYears": 3.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002227721",
+      "EmissionName": "DOBCNO09.00%111226",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 9.0,
+      "IssueDate": "2023-12-11",
+      "MaturityDate": "2026-12-11",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 100000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002227721",
       "Alias": "NO111226",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2023-12-11",
       "MaturityDate": "2026-12-11",
       "CouponRate": 9.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -425,6 +483,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000600729",
@@ -435,7 +495,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -445,6 +505,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000600828",
@@ -455,7 +517,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -465,6 +527,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000600927",
@@ -475,7 +539,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -485,6 +549,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000601024",
@@ -495,7 +561,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -505,6 +571,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005207118",
@@ -515,7 +583,7 @@
       "CouponRate": 6.65,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 9
     }
   },
@@ -525,6 +593,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200112",
@@ -535,7 +605,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -545,17 +615,35 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002223621",
+      "EmissionName": "DOBCNO08.00%150127",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 8.0,
+      "IssueDate": "2022-01-15",
+      "MaturityDate": "2027-01-15",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 60000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002223621",
       "Alias": "NO150127",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2022-01-15",
       "MaturityDate": "2027-01-15",
       "CouponRate": 8.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -565,6 +653,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579EBV85",
@@ -585,6 +675,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301017",
@@ -595,7 +687,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -605,6 +697,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300910",
@@ -615,7 +709,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -625,6 +719,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300811",
@@ -635,7 +731,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -645,6 +741,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300712",
@@ -655,7 +753,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -665,6 +763,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300613",
@@ -675,7 +775,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -685,6 +785,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300316",
@@ -695,7 +797,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -705,6 +807,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300415",
@@ -715,7 +819,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -725,6 +829,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300217",
@@ -735,7 +841,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -745,6 +851,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300118",
@@ -755,7 +863,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -765,6 +873,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014300514",
@@ -775,7 +885,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -785,6 +895,8 @@
     "SourceTermYears": 10.5,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005205617",
@@ -795,7 +907,7 @@
       "CouponRate": 11.25,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -805,17 +917,35 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002223928",
+      "EmissionName": "DOBCNO08.00%120227",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 8.0,
+      "IssueDate": "2022-02-12",
+      "MaturityDate": "2027-02-12",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 60000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002223928",
       "Alias": "NO120227",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2022-02-12",
       "MaturityDate": "2027-02-12",
       "CouponRate": 8.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -825,6 +955,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000601123",
@@ -835,7 +967,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -845,6 +977,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000601222",
@@ -855,7 +989,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -865,17 +999,35 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002224223",
+      "EmissionName": "DOBCNO08.00%260227",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 8.0,
+      "IssueDate": "2022-02-26",
+      "MaturityDate": "2027-02-26",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 60000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002224223",
       "Alias": "NO260227",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2022-02-26",
       "MaturityDate": "2027-02-26",
       "CouponRate": 8.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -885,6 +1037,8 @@
     "SourceTermYears": 10.5,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005205716",
@@ -895,7 +1049,7 @@
       "CouponRate": 6.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 9
     }
   },
@@ -905,17 +1059,35 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002224124",
+      "EmissionName": "DOBCNO08.00%120327",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 8.0,
+      "IssueDate": "2022-03-12",
+      "MaturityDate": "2027-03-12",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 100000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002224124",
       "Alias": "NO120327",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2022-03-12",
       "MaturityDate": "2027-03-12",
       "CouponRate": 8.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -925,6 +1097,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302015",
@@ -935,7 +1109,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -945,6 +1119,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301918",
@@ -955,7 +1131,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -965,6 +1141,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301819",
@@ -975,7 +1153,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -985,6 +1163,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301710",
@@ -995,7 +1175,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1005,6 +1185,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301611",
@@ -1015,7 +1197,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1025,6 +1207,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301413",
@@ -1035,7 +1219,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1045,6 +1229,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301314",
@@ -1055,7 +1241,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1065,6 +1251,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301215",
@@ -1075,7 +1263,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1085,6 +1273,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301116",
@@ -1095,7 +1285,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1105,6 +1295,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014301512",
@@ -1115,7 +1307,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1125,6 +1317,8 @@
     "SourceTermYears": 21.1,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
     "Bond": {
       "ISIN": "USP3579EAG28",
@@ -1145,6 +1339,8 @@
     "SourceTermYears": 4.0,
     "Issuer": "PARVAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": "El plazo declarado no coincide con las fechas de emisión y vencimiento. Se deben verificar los términos antes de valorar.",
     "Bond": {
       "ISIN": "DO2006804721",
@@ -1155,7 +1351,7 @@
       "CouponRate": 10.3,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1165,6 +1361,8 @@
     "SourceTermYears": 4.0,
     "Issuer": "REMIX",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
     "Bond": {
       "ISIN": "DO2013001626",
@@ -1175,7 +1373,7 @@
       "CouponRate": 6.7,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 10
     }
   },
@@ -1185,6 +1383,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302718",
@@ -1195,7 +1395,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1205,6 +1405,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303013",
@@ -1215,7 +1417,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1225,6 +1427,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302916",
@@ -1235,7 +1439,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1245,6 +1449,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302817",
@@ -1255,7 +1461,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1265,6 +1471,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302619",
@@ -1275,7 +1483,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1285,6 +1493,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302213",
@@ -1295,7 +1505,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1305,6 +1515,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302411",
@@ -1315,7 +1527,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1325,6 +1537,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302114",
@@ -1335,7 +1549,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1345,6 +1559,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302510",
@@ -1355,7 +1571,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1365,6 +1581,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014302312",
@@ -1375,7 +1593,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1385,6 +1603,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303914",
@@ -1395,7 +1615,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1405,6 +1625,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303815",
@@ -1415,7 +1637,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1425,6 +1647,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303716",
@@ -1435,7 +1659,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1445,6 +1669,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303617",
@@ -1455,7 +1681,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1465,6 +1691,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304011",
@@ -1475,7 +1703,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1485,6 +1713,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303419",
@@ -1495,7 +1725,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1505,6 +1735,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303310",
@@ -1515,7 +1747,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1525,6 +1757,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303211",
@@ -1535,7 +1769,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1545,6 +1779,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303112",
@@ -1555,7 +1791,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1565,6 +1801,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014303518",
@@ -1575,7 +1813,7 @@
       "CouponRate": 6.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1585,6 +1823,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304714",
@@ -1595,7 +1835,7 @@
       "CouponRate": 6.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1605,6 +1845,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304615",
@@ -1615,7 +1857,7 @@
       "CouponRate": 6.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1625,6 +1867,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304417",
@@ -1635,7 +1879,7 @@
       "CouponRate": 6.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1645,6 +1889,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304516",
@@ -1655,7 +1901,7 @@
       "CouponRate": 6.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1665,6 +1911,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304110",
@@ -1675,7 +1923,7 @@
       "CouponRate": 6.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1685,6 +1933,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304318",
@@ -1695,7 +1945,7 @@
       "CouponRate": 6.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1705,6 +1955,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304219",
@@ -1715,7 +1967,7 @@
       "CouponRate": 6.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1725,17 +1977,35 @@
     "SourceTermYears": 2.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002261027",
+      "EmissionName": "DOBCNO8.50%011027",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 8.5,
+      "IssueDate": "2025-10-01",
+      "MaturityDate": "2027-10-01",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 50000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002261027",
       "Alias": "NO011027",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2025-10-01",
       "MaturityDate": "2027-10-01",
       "CouponRate": 8.5,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -1745,6 +2015,8 @@
     "SourceTermYears": 8.0,
     "Issuer": "SANTA CRUZ",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2003800623",
@@ -1755,7 +2027,7 @@
       "CouponRate": 10.15,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1765,6 +2037,8 @@
     "SourceTermYears": 4.0,
     "Issuer": "UNITED CAPITAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": "El plazo declarado no coincide con las fechas de emisión y vencimiento. Se deben verificar los términos antes de valorar.",
     "Bond": {
       "ISIN": "DO2012704527",
@@ -1775,7 +2049,7 @@
       "CouponRate": 10.0,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1785,6 +2059,8 @@
     "SourceTermYears": 4.0,
     "Issuer": "UNITED CAPITAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": "El plazo declarado no coincide con las fechas de emisión y vencimiento. Se deben verificar los términos antes de valorar.",
     "Bond": {
       "ISIN": "DO2012704626",
@@ -1795,7 +2071,7 @@
       "CouponRate": 10.0,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1805,6 +2081,8 @@
     "SourceTermYears": 4.0,
     "Issuer": "UNITED CAPITAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": "El plazo declarado no coincide con las fechas de emisión y vencimiento. Se deben verificar los términos antes de valorar.",
     "Bond": {
       "ISIN": "DO2012704725",
@@ -1815,7 +2093,7 @@
       "CouponRate": 10.0,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1825,6 +2103,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014305216",
@@ -1835,7 +2115,7 @@
       "CouponRate": 5.9,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1845,6 +2125,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014305117",
@@ -1855,7 +2137,7 @@
       "CouponRate": 5.9,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1865,6 +2147,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304912",
@@ -1875,7 +2159,7 @@
       "CouponRate": 5.9,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1885,6 +2169,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014304813",
@@ -1895,7 +2181,7 @@
       "CouponRate": 5.9,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1905,6 +2191,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "DOMINICAN POWER PARTNERS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014305018",
@@ -1915,7 +2203,7 @@
       "CouponRate": 5.9,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1925,6 +2213,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CEPM",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2009904510",
@@ -1935,7 +2225,7 @@
       "CouponRate": 5.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -1945,17 +2235,35 @@
     "SourceTermYears": 3.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002228612",
+      "EmissionName": "DOBCNO8.00%031227",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 8.0,
+      "IssueDate": "2024-12-03",
+      "MaturityDate": "2027-12-03",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 50000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002228612",
       "Alias": "NO031227",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2024-12-03",
       "MaturityDate": "2027-12-03",
       "CouponRate": 8.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -1965,6 +2273,8 @@
     "SourceTermYears": 3.0,
     "Issuer": "PRIMMA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2030300126",
@@ -1975,7 +2285,7 @@
       "CouponRate": 10.5,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -1985,6 +2295,8 @@
     "SourceTermYears": 3.0,
     "Issuer": "PRIMMA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2030300225",
@@ -1995,7 +2307,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2005,6 +2317,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005251025",
@@ -2015,7 +2329,7 @@
       "CouponRate": 18.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2025,17 +2339,35 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002226525",
+      "EmissionName": "DOBCNO15.00%180228",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 15.0,
+      "IssueDate": "2023-02-18",
+      "MaturityDate": "2028-02-18",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 100000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002226525",
       "Alias": "NO180228",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2023-02-18",
       "MaturityDate": "2028-02-18",
       "CouponRate": 15.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2045,17 +2377,35 @@
     "SourceTermYears": 3.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002228729",
+      "EmissionName": "DOBCNO9.50%030328",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 9.5,
+      "IssueDate": "2025-03-03",
+      "MaturityDate": "2028-03-03",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 50000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002228729",
       "Alias": "NO030328",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2025-03-03",
       "MaturityDate": "2028-03-03",
       "CouponRate": 9.5,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2065,17 +2415,35 @@
     "SourceTermYears": 3.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002230824",
+      "EmissionName": "DOBCNO10.00%310328",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 10.0,
+      "IssueDate": "2025-03-31",
+      "MaturityDate": "2028-03-31",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 50000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002230824",
       "Alias": "NO310328",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2025-03-31",
       "MaturityDate": "2028-03-31",
       "CouponRate": 10.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2085,6 +2453,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005252429",
@@ -2095,7 +2465,7 @@
       "CouponRate": 13.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2105,6 +2475,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005208728",
@@ -2115,7 +2487,7 @@
       "CouponRate": 8.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2125,6 +2497,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECB13",
@@ -2145,6 +2519,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "BHD LEON",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000700123",
@@ -2155,7 +2531,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2165,6 +2541,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
     "Bond": {
       "ISIN": "DO1005206516",
@@ -2175,7 +2553,7 @@
       "CouponRate": 10.75,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2185,6 +2563,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CONSORCIO MINERO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2015200127",
@@ -2195,7 +2575,7 @@
       "CouponRate": 12.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2205,6 +2585,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200211",
@@ -2215,7 +2597,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2225,17 +2607,35 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002227317",
+      "EmissionName": "DOBCNO11.00%150928",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 11.0,
+      "IssueDate": "2023-09-15",
+      "MaturityDate": "2028-09-15",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 100000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002227317",
       "Alias": "NO150928",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2023-09-15",
       "MaturityDate": "2028-09-15",
       "CouponRate": 11.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2245,6 +2645,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CONSORCIO MINERO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2015200226",
@@ -2255,7 +2657,7 @@
       "CouponRate": 12.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2265,6 +2667,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CONSORCIO MINERO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2015200325",
@@ -2275,7 +2679,7 @@
       "CouponRate": 12.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2285,17 +2689,35 @@
     "SourceTermYears": 3.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002261324",
+      "EmissionName": "DOBCNO9.25%241128",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 9.25,
+      "IssueDate": "2025-11-24",
+      "MaturityDate": "2028-11-24",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 60000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002261324",
       "Alias": "NO241128",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2025-11-24",
       "MaturityDate": "2028-11-24",
       "CouponRate": 9.25,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2305,17 +2727,35 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002228125",
+      "EmissionName": "DOBCNO10.00%090229",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 10.0,
+      "IssueDate": "2024-02-09",
+      "MaturityDate": "2029-02-09",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 100000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002228125",
       "Alias": "NO090229",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2024-02-09",
       "MaturityDate": "2029-02-09",
       "CouponRate": 10.0,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2325,6 +2765,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECP09",
@@ -2345,6 +2787,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014201029",
@@ -2355,7 +2799,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2365,6 +2809,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200922",
@@ -2375,7 +2821,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2385,6 +2831,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200823",
@@ -2395,7 +2843,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2405,6 +2853,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200724",
@@ -2415,7 +2865,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2425,6 +2875,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200328",
@@ -2435,7 +2887,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2445,6 +2897,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200526",
@@ -2455,7 +2909,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2465,6 +2919,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200427",
@@ -2475,7 +2931,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2485,6 +2941,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://rdval.com.do/rdval-informa/catalogo-de-emisiones-valoradas-vdif",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014200625",
@@ -2495,7 +2953,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2505,6 +2963,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CONSORCIO MINERO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2015200424",
@@ -2515,7 +2975,7 @@
       "CouponRate": 11.5,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2525,6 +2985,8 @@
     "SourceTermYears": 5.0,
     "Issuer": "CCI",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2025800114",
@@ -2535,7 +2997,7 @@
       "CouponRate": 12.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2545,6 +3007,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "GULFSTREAM",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2016300124",
@@ -2555,7 +3019,7 @@
       "CouponRate": 11.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2565,6 +3029,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "GULFSTREAM",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2016300223",
@@ -2575,7 +3041,7 @@
       "CouponRate": 11.15,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2585,6 +3051,8 @@
     "SourceTermYears": 9.0,
     "Issuer": "Hacienda",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005208215",
@@ -2595,7 +3063,7 @@
       "CouponRate": 6.95,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 7
     }
   },
@@ -2605,6 +3073,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005204412",
@@ -2615,7 +3085,7 @@
       "CouponRate": 11.375,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2625,6 +3095,8 @@
     "SourceTermYears": 4.0,
     "Issuer": "UNITED CAPITAL",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2012704824",
@@ -2635,7 +3107,7 @@
       "CouponRate": 0.25,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2645,6 +3117,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CONSORCIO MINERO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2015200523",
@@ -2655,7 +3129,7 @@
       "CouponRate": 11.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2665,6 +3139,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005211227",
@@ -2675,7 +3151,7 @@
       "CouponRate": 12.75,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2685,17 +3161,35 @@
     "SourceTermYears": 4.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002261126",
+      "EmissionName": "DOBCNO9.50%280929",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 9.5,
+      "IssueDate": "2025-09-28",
+      "MaturityDate": "2029-09-28",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 50000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002261126",
       "Alias": "NO280929",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2025-09-28",
       "MaturityDate": "2029-09-28",
       "CouponRate": 9.5,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2705,6 +3199,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "LAFISE",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2015500120",
@@ -2715,7 +3211,7 @@
       "CouponRate": 13.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2725,6 +3221,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005207027",
@@ -2735,7 +3233,7 @@
       "CouponRate": 10.75,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2745,17 +3243,35 @@
     "SourceTermYears": 4.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002261423",
+      "EmissionName": "DOBCNO9.50%301129",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 9.5,
+      "IssueDate": "2025-11-30",
+      "MaturityDate": "2029-11-30",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 80000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002261423",
       "Alias": "NO301129",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2025-11-30",
       "MaturityDate": "2029-11-30",
       "CouponRate": 9.5,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2765,6 +3281,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005207217",
@@ -2775,7 +3293,7 @@
       "CouponRate": 10.375,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2785,17 +3303,35 @@
     "SourceTermYears": 4.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002261522",
+      "EmissionName": "DOBCNO9.50%180130",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 9.5,
+      "IssueDate": "2026-01-18",
+      "MaturityDate": "2030-01-18",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 70000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002261522",
       "Alias": "NO180130",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2026-01-18",
       "MaturityDate": "2030-01-18",
       "CouponRate": 9.5,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2805,6 +3341,8 @@
     "SourceTermYears": 5.0,
     "Issuer": "CCI",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2025800213",
@@ -2815,7 +3353,7 @@
       "CouponRate": 11.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2825,6 +3363,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECF27",
@@ -2845,17 +3385,35 @@
     "SourceTermYears": 4.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002261621",
+      "EmissionName": "DOBCNO9.50%010230",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 9.5,
+      "IssueDate": "2026-02-01",
+      "MaturityDate": "2030-02-01",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 40000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002261621",
       "Alias": "NO010230",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2026-02-01",
       "MaturityDate": "2030-02-01",
       "CouponRate": 9.5,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2865,6 +3423,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ACERO ESTRELLA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2018100126",
@@ -2875,7 +3435,7 @@
       "CouponRate": 12.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2885,6 +3445,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005207829",
@@ -2895,7 +3457,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -2905,17 +3467,35 @@
     "SourceTermYears": 4.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002261829",
+      "EmissionName": "DOBCNO9.50%010330",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 9.5,
+      "IssueDate": "2026-03-01",
+      "MaturityDate": "2030-03-01",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 50000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002261829",
       "Alias": "NO010330",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2026-03-01",
       "MaturityDate": "2030-03-01",
       "CouponRate": 9.5,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -2925,6 +3505,8 @@
     "SourceTermYears": 5.0,
     "Issuer": "CCI",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2025800312",
@@ -2935,7 +3517,7 @@
       "CouponRate": 11.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -2945,6 +3527,8 @@
     "SourceTermYears": 5.0,
     "Issuer": "CCI",
     "Methodology": "Actual/360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2025800411",
@@ -2955,7 +3539,7 @@
       "CouponRate": 12.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -2965,6 +3549,8 @@
     "SourceTermYears": 5.0,
     "Issuer": "BANFONDESA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2014500428",
@@ -2975,7 +3561,7 @@
       "CouponRate": 10.0,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -2985,6 +3571,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "ASOC CIBAO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2003700229",
@@ -2995,7 +3583,7 @@
       "CouponRate": 10.3,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3005,6 +3593,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ACERO ESTRELLA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2018100225",
@@ -3015,7 +3605,7 @@
       "CouponRate": 11.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3025,6 +3615,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "SANTA CRUZ",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2003800722",
@@ -3035,7 +3627,7 @@
       "CouponRate": 9.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3045,6 +3637,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ACERO ESTRELLA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2018100324",
@@ -3055,7 +3649,7 @@
       "CouponRate": 11.25,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3065,6 +3659,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "BHD LEON",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000700222",
@@ -3075,7 +3671,7 @@
       "CouponRate": 9.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3085,6 +3681,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "BHD LEON",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000700321",
@@ -3095,7 +3693,7 @@
       "CouponRate": 9.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3105,6 +3703,8 @@
     "SourceTermYears": 8.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECR64",
@@ -3125,6 +3725,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005213025",
@@ -3135,7 +3737,7 @@
       "CouponRate": 10.25,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -3145,6 +3747,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "PROMERICA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2003000224",
@@ -3155,7 +3759,7 @@
       "CouponRate": 9.2,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3165,6 +3769,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005208629",
@@ -3175,7 +3781,7 @@
       "CouponRate": 8.625,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -3185,6 +3791,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ING. ESTRELLA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2020000124",
@@ -3195,7 +3803,7 @@
       "CouponRate": 8.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3205,17 +3813,35 @@
     "SourceTermYears": 5.0,
     "Issuer": "BCRD",
     "Methodology": "ICMA",
+    "OfferingTerms": {
+      "ISIN": "DO1002262322",
+      "EmissionName": "DOBCNO10.25%101031",
+      "FaceValue": 10000,
+      "Instrument": "NOTAS DEL BANCO CENTRAL",
+      "RateType": "TASA FIJA",
+      "CouponRate": 10.25,
+      "IssueDate": "2026-10-10",
+      "MaturityDate": "2031-10-10",
+      "MinimumInvestment": 1000000,
+      "Audience": "Público en General",
+      "TotalAmount": 60000000000,
+      "Currency": "DOP",
+      "Provenance": "User-supplied table",
+      "ReceivedOn": "2026-12-02",
+      "ReferenceUrl": "https://mercadodevalores.simv.gob.do/ParticipantEntity?participantTypeCode=EV&participantTypeName=EMISIONES&typeGroup=1"
+    },
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1002262322",
       "Alias": "NO101031",
-      "Type": "Bono",
+      "Type": "Nota",
       "IssueDate": "2026-10-10",
       "MaturityDate": "2031-10-10",
       "CouponRate": 10.25,
       "Frequency": 2,
-      "Denomination": 1,
-      "Currency": null,
+      "Denomination": 10000,
+      "Currency": "DOP",
       "CalculationMethod": 5
     }
   },
@@ -3225,6 +3851,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ING. ESTRELLA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2020000223",
@@ -3235,7 +3863,7 @@
       "CouponRate": 8.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3245,6 +3873,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "FID BONA CAPITAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://popularenlinea.com/Personas/Documents/Fiduciaria/Fideicomiso-Bona-Capital/2024/simv-%20pago%20derechos%20-%20febrero%202024-%20Firmado.pdf",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2020200120",
@@ -3255,7 +3885,7 @@
       "CouponRate": 9.45,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3265,6 +3895,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "BANESCO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2010200122",
@@ -3275,7 +3907,7 @@
       "CouponRate": 9.25,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3285,6 +3917,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "EGE ITABO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006901311",
@@ -3295,7 +3929,7 @@
       "CouponRate": 5.65,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3305,6 +3939,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011701029",
@@ -3315,7 +3951,7 @@
       "CouponRate": 8.75,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3325,6 +3961,8 @@
     "SourceTermYears": 8.0,
     "Issuer": "SANTA CRUZ",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2003800821",
@@ -3335,7 +3973,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3345,6 +3983,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CARIBE",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006302122",
@@ -3355,7 +3995,7 @@
       "CouponRate": 9.5,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3365,6 +4005,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "EGE ITABO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006901410",
@@ -3375,7 +4017,7 @@
       "CouponRate": 5.15,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3385,6 +4027,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "EGE ITABO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006901527",
@@ -3395,7 +4039,7 @@
       "CouponRate": 5.15,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3405,6 +4049,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005206011",
@@ -3415,7 +4061,7 @@
       "CouponRate": 12.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -3425,6 +4071,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "PROMERICA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2003000323",
@@ -3435,7 +4083,7 @@
       "CouponRate": 13.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3445,6 +4093,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RESERVAS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2002500422",
@@ -3455,7 +4105,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3465,6 +4115,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000601321",
@@ -3475,7 +4127,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3485,6 +4137,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "BHD",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000700420",
@@ -3495,7 +4149,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3505,6 +4159,8 @@
     "SourceTermYears": 12.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECH82",
@@ -3525,6 +4181,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECQ81",
@@ -3535,7 +4193,7 @@
       "CouponRate": 13.625,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 7
     }
   },
@@ -3545,6 +4203,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "HAINA INVESTMENT",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2022700119",
@@ -3555,7 +4215,7 @@
       "CouponRate": 8.45,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3565,6 +4225,8 @@
     "SourceTermYears": 11.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECN50",
@@ -3585,6 +4247,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "HAINA INVESTMENT",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2022700226",
@@ -3595,7 +4259,7 @@
       "CouponRate": 8.35,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3605,6 +4269,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "HAINA INVESTMENT",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2022700325",
@@ -3615,7 +4281,7 @@
       "CouponRate": 8.3,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3625,6 +4291,8 @@
     "SourceTermYears": 7.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011751321",
@@ -3635,7 +4303,7 @@
       "CouponRate": 11.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3645,6 +4313,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "HAINA INVESTMENT",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2022700416",
@@ -3655,7 +4325,7 @@
       "CouponRate": 8.2,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 9
     }
   },
@@ -3665,6 +4335,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CARIBE",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006302221",
@@ -3675,7 +4347,7 @@
       "CouponRate": 11.25,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3685,6 +4357,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000601420",
@@ -3695,7 +4369,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3705,6 +4379,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005206722",
@@ -3715,7 +4391,7 @@
       "CouponRate": 11.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -3725,6 +4401,8 @@
     "SourceTermYears": 11.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005212019",
@@ -3735,7 +4413,7 @@
       "CouponRate": 13.625,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -3745,6 +4423,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "HAINA INVESTMENT",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2022700515",
@@ -3755,7 +4435,7 @@
       "CouponRate": 8.15,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3765,6 +4445,8 @@
     "SourceTermYears": 9.0,
     "Issuer": "ASOC POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2011701128",
@@ -3775,7 +4457,7 @@
       "CouponRate": 11.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3785,6 +4467,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "HAINA INVESTMENT",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2022700614",
@@ -3795,7 +4479,7 @@
       "CouponRate": 8.1,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3805,6 +4489,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "HAINA INVESTMENT",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2022700713",
@@ -3815,7 +4501,7 @@
       "CouponRate": 8.05,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3825,6 +4511,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "POPULAR",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2000601511",
@@ -3835,7 +4523,7 @@
       "CouponRate": 9.85,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3845,6 +4533,8 @@
     "SourceTermYears": 12.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005210922",
@@ -3855,7 +4545,7 @@
       "CouponRate": 13.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -3865,6 +4555,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ENADOM",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2028900119",
@@ -3875,7 +4567,7 @@
       "CouponRate": 7.9,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3885,6 +4577,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ENADOM",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2028900218",
@@ -3895,7 +4589,7 @@
       "CouponRate": 7.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3905,6 +4599,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "PROMERICA",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2003000620",
@@ -3915,7 +4611,7 @@
       "CouponRate": 12.0,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3925,6 +4621,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "RESERVAS",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2002500521",
@@ -3935,7 +4633,7 @@
       "CouponRate": 10.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -3945,6 +4643,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ENADOM",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2028900317",
@@ -3955,7 +4655,7 @@
       "CouponRate": 7.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -3965,6 +4665,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005207316",
@@ -3975,7 +4677,7 @@
       "CouponRate": 10.875,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -3985,6 +4687,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005207928",
@@ -3995,7 +4699,7 @@
       "CouponRate": 10.25,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -4005,6 +4709,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ENADOM",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2028900416",
@@ -4015,7 +4721,7 @@
       "CouponRate": 7.4,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -4025,6 +4731,8 @@
     "SourceTermYears": 11.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005213421",
@@ -4035,7 +4743,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -4045,6 +4753,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "ALNAP",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2012503127",
@@ -4055,7 +4765,7 @@
       "CouponRate": 12.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -4065,6 +4775,8 @@
     "SourceTermYears": 12.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECS48",
@@ -4075,7 +4787,7 @@
       "CouponRate": 11.25,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 7
     }
   },
@@ -4085,6 +4797,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECZ80",
@@ -4095,7 +4809,7 @@
       "CouponRate": 5.875,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 7
     }
   },
@@ -4105,6 +4819,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CONSORCIO MACAO",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2009943013",
@@ -4115,7 +4831,7 @@
       "CouponRate": 6.95,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -4125,7 +4841,9 @@
     "SourceTermYears": 15.0,
     "Issuer": "TIDOM",
     "Methodology": "Actual/360",
-    "UnsupportedReason": null,
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO186",
+    "UnsupportedReason": "La documentación describe amortizaciones de capital. Falta implementar y verificar el calendario contractual de pagos; esta valoración no está disponible.",
     "Bond": {
       "ISIN": "DO2018600117",
       "Alias": "VT1TDH01",
@@ -4135,7 +4853,7 @@
       "CouponRate": 8.4,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -4145,7 +4863,9 @@
     "SourceTermYears": 15.0,
     "Issuer": "TIDOM",
     "Methodology": "Actual/360",
-    "UnsupportedReason": null,
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO186",
+    "UnsupportedReason": "La documentación describe amortizaciones de capital. Falta implementar y verificar el calendario contractual de pagos; esta valoración no está disponible.",
     "Bond": {
       "ISIN": "DO2018600216",
       "Alias": "VT1TDH02",
@@ -4155,7 +4875,7 @@
       "CouponRate": 10.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -4165,7 +4885,9 @@
     "SourceTermYears": 15.0,
     "Issuer": "TIDOM",
     "Methodology": "Actual/360",
-    "UnsupportedReason": null,
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO186",
+    "UnsupportedReason": "La documentación describe amortizaciones de capital. Falta implementar y verificar el calendario contractual de pagos; esta valoración no está disponible.",
     "Bond": {
       "ISIN": "DO2018600315",
       "Alias": "VT1TDH03",
@@ -4175,7 +4897,7 @@
       "CouponRate": 12.5,
       "Frequency": 12,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 10
     }
   },
@@ -4185,6 +4907,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CARIBE",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006302429",
@@ -4195,7 +4919,7 @@
       "CouponRate": 12.75,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -4205,6 +4929,8 @@
     "SourceTermYears": 10.0,
     "Issuer": "CARIBE",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO2006302429",
@@ -4215,7 +4941,7 @@
       "CouponRate": 12.75,
       "Frequency": 4,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -4225,6 +4951,8 @@
     "SourceTermYears": 12.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
     "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
     "Bond": {
       "ISIN": "USP3579ECV76",
@@ -4235,7 +4963,7 @@
       "CouponRate": 10.75,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 7
     }
   },
@@ -4245,6 +4973,8 @@
     "SourceTermYears": 12.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
     "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
     "Bond": {
       "ISIN": "USP3579ECU93",
@@ -4255,7 +4985,7 @@
       "CouponRate": 6.6,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 7
     }
   },
@@ -4265,7 +4995,9 @@
     "SourceTermYears": 15.0,
     "Issuer": "FID. LARIMAR",
     "Methodology": "Actual/365",
-    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO203",
+    "UnsupportedReason": "La documentación describe amortizaciones de capital. Falta implementar y verificar el calendario contractual de pagos; esta valoración no está disponible.",
     "Bond": {
       "ISIN": "DO2020300110",
       "Alias": "FOVER1LAR01",
@@ -4275,7 +5007,7 @@
       "CouponRate": 5.15,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -4285,7 +5017,9 @@
     "SourceTermYears": 14.0,
     "Issuer": "FID. LARIMAR",
     "Methodology": "Actual/365",
-    "UnsupportedReason": "Fechas irregulares: falta el calendario contractual de cupones. No se puede verificar esta valoración.",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://www.cevaldom.com/mercado/emisiones/emisor?idEm=DO203",
+    "UnsupportedReason": "La documentación describe amortizaciones de capital. Falta implementar y verificar el calendario contractual de pagos; esta valoración no está disponible.",
     "Bond": {
       "ISIN": "DO2020300227",
       "Alias": "FOVER1LAR02",
@@ -4295,7 +5029,7 @@
       "CouponRate": 5.05,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 6
     }
   },
@@ -4305,6 +5039,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnefidureservaspeastus.azureedge.net/fiduciaria/media/le3j50o5/informe-tenedores_junio_2026-sivfop-003-copia.pdf",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014201128",
@@ -4315,7 +5051,7 @@
       "CouponRate": 9.25,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -4325,6 +5061,8 @@
     "SourceTermYears": 12.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnebrpeastus.azureedge.net/banreservas/media/irwoumf3/monitor-financiero-al-20-de-noviembre-2026.pdf",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECY16",
@@ -4335,7 +5073,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 7
     }
   },
@@ -4345,6 +5083,8 @@
     "SourceTermYears": 12.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECW59",
@@ -4365,6 +5105,8 @@
     "SourceTermYears": 13.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005252528",
@@ -4375,7 +5117,7 @@
       "CouponRate": 10.5,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -4385,6 +5127,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnefidureservaspeastus.azureedge.net/fiduciaria/media/le3j50o5/informe-tenedores_junio_2026-sivfop-003-copia.pdf",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014201227",
@@ -4395,7 +5139,7 @@
       "CouponRate": 12.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -4405,6 +5149,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "RD VIAL",
     "Methodology": "Actual/365",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": "https://cdnefidureservaspeastus.azureedge.net/fiduciaria/media/le3j50o5/informe-tenedores_junio_2026-sivfop-003-copia.pdf",
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1014201326",
@@ -4415,7 +5161,7 @@
       "CouponRate": 11.75,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 6
     }
   },
@@ -4425,6 +5171,8 @@
     "SourceTermYears": 20.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005207415",
@@ -4435,7 +5183,7 @@
       "CouponRate": 11.375,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -4445,6 +5193,8 @@
     "SourceTermYears": 20.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005208025",
@@ -4455,7 +5205,7 @@
       "CouponRate": 10.875,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -4465,6 +5215,8 @@
     "SourceTermYears": 20.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005208124",
@@ -4475,7 +5227,7 @@
       "CouponRate": 10.875,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -4485,6 +5237,8 @@
     "SourceTermYears": 20.0,
     "Issuer": "Hacienda",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005208322",
@@ -4495,7 +5249,7 @@
       "CouponRate": 6.75,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "USD",
       "CalculationMethod": 7
     }
   },
@@ -4505,6 +5259,8 @@
     "SourceTermYears": 20.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECJ49",
@@ -4525,6 +5281,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005254128",
@@ -4535,7 +5293,7 @@
       "CouponRate": 12.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -4545,6 +5303,8 @@
     "SourceTermYears": 15.0,
     "Issuer": "Hacienda",
     "Methodology": "Actual/Actual",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "DO1005254219",
@@ -4555,7 +5315,7 @@
       "CouponRate": 12.0,
       "Frequency": 2,
       "Denomination": 1,
-      "Currency": null,
+      "Currency": "DOP",
       "CalculationMethod": 9
     }
   },
@@ -4565,6 +5325,8 @@
     "SourceTermYears": 30.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579EAY34",
@@ -4585,6 +5347,8 @@
     "SourceTermYears": 30.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579EAY34",
@@ -4605,6 +5369,8 @@
     "SourceTermYears": 30.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579EBE60",
@@ -4625,6 +5391,8 @@
     "SourceTermYears": 30.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579EBY25",
@@ -4645,6 +5413,8 @@
     "SourceTermYears": 30.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECE51",
@@ -4665,6 +5435,8 @@
     "SourceTermYears": 30.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECX33",
@@ -4685,6 +5457,8 @@
     "SourceTermYears": 40.0,
     "Issuer": "GlobalLink",
     "Methodology": "ISMA-30-360",
+    "OfferingTerms": null,
+    "CurrencySourceUrl": null,
     "UnsupportedReason": null,
     "Bond": {
       "ISIN": "USP3579ECG00",

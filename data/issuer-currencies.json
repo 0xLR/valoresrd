@@ -1,0 +1,128 @@
+[
+  {
+    "Issuer": "CEPM",
+    "Currency": "USD"
+  },
+  {
+    "Issuer": "EGE ITABO",
+    "Currency": "USD"
+  },
+  {
+    "Issuer": "ENADOM",
+    "Currency": "USD"
+  },
+  {
+    "Issuer": "HAINA INVESTMENT",
+    "Currency": "USD"
+  },
+  {
+    "Issuer": "REMIX",
+    "Currency": "USD"
+  },
+  {
+    "Issuer": "Hacienda",
+    "NameContains": "MHUS",
+    "Currency": "USD",
+    "OtherwiseCurrency": "DOP"
+  },
+  {
+    "Issuer": "ACERO ESTRELLA",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "ALNAP",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "ALPHA",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "ASOC CIBAO",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "ASOC POPULAR",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "BANESCO",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "BANFONDESA",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "BCRD",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "BHD",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "BHD LEON",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "CARIBE",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "CCI",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "CONSORCIO MACAO",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "CONSORCIO MINERO",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "DOMINICAN POWER PARTNERS",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "GULFSTREAM",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "ING. ESTRELLA",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "LAFISE",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "PARVAL",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "POPULAR",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "PRIMMA",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "PROMERICA",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "RESERVAS",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "SANTA CRUZ",
+    "Currency": "DOP"
+  },
+  {
+    "Issuer": "UNITED CAPITAL",
+    "Currency": "DOP"
+  }
+]

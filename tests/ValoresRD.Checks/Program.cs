@@ -57,9 +57,15 @@ Console.WriteLine("PASS invalid inputs, recorded pre-WASM output, original engin
 
 Utility.LoadJson(File.ReadAllText(Path.Combine(AppContext.BaseDirectory,"Data/newer_bonds.json")));
 Assert(Utility.Catalog.Count == 235 && Utility.Catalog.Select(c=>c.Id).Distinct().Count() == 235,"New catalog count or source IDs changed");
-Assert(Utility.Catalog.Count(c=>c.UnsupportedReason != null) == 11,"Unverified records must remain withheld");
+Assert(Utility.Catalog.Count(c=>c.UnsupportedReason != null) == 14,"Unverified records must remain withheld");
+using var verifiedCurrencySource=JsonDocument.Parse(File.ReadAllText(Path.Combine(AppContext.BaseDirectory,"Data/verified-bond-currencies.json")));
+var verifiedCurrencies=verifiedCurrencySource.RootElement.EnumerateArray().ToDictionary(row=>row.GetProperty("ISIN").GetString());
+Assert(verifiedCurrencies.Count == 25,"Expected 25 individually sourced currencies");
 using var originalSource=JsonDocument.Parse(File.ReadAllText(Path.Combine(AppContext.BaseDirectory,"Data/bcrd-source.json")));
 var sourceRecords=originalSource.RootElement.GetProperty("result").EnumerateArray().ToDictionary(row=>row.GetProperty("id").GetInt32());
+using var suppliedTerms=JsonDocument.Parse(File.ReadAllText(Path.Combine(AppContext.BaseDirectory,"Data/bcrd-offering-terms.json")));
+var offeringRecords=suppliedTerms.RootElement.EnumerateArray().ToDictionary(row=>row.GetProperty("ISIN").GetString());
+Assert(offeringRecords.Count == 19 && Utility.Catalog.Count(c=>c.OfferingTerms != null) == 19,"Expected 19 supplied ISIN matches");
 Assert(sourceRecords.Count == Utility.Catalog.Count,"Source records were lost during normalization");
 foreach(var entry in Utility.Catalog)
 {
@@ -68,10 +74,34 @@ foreach(var entry in Utility.Catalog)
     Assert(entry.Bond.ISIN == row.GetProperty("isinCode").GetString() && entry.Bond.Alias == row.GetProperty("nemotecnicCode").GetString(),"Source identity changed");
     Assert(entry.Bond.IssueDate == row.GetProperty("issueDate").GetDateTime().Date && entry.Bond.MaturityDate == row.GetProperty("dueDate").GetDateTime().Date,"Source dates changed");
     Assert(entry.Bond.CouponRate == row.GetProperty("couponInterestRate").GetDouble() && entry.Bond.Frequency == row.GetProperty("periodicity").GetInt32(),"Source coupon changed");
-    Assert(entry.Methodology == row.GetProperty("metodologyName").GetString() && entry.Bond.Currency == null,"Methodology changed or currency was guessed");
+    Assert(entry.Methodology == row.GetProperty("metodologyName").GetString(),"Methodology changed");
     Assert(entry.SourceTermYears == row.GetProperty("years").GetDouble(),"Stated term was lost");
+    if(entry.OfferingTerms is { } terms)
+    {
+        Assert(offeringRecords.TryGetValue(entry.Bond.ISIN,out var evidence),"Offering terms have no supplied evidence");
+        Assert(entry.Issuer == "BCRD" && terms.ISIN == entry.Bond.ISIN && terms.IssueDate == entry.Bond.IssueDate && terms.MaturityDate == entry.Bond.MaturityDate && terms.CouponRate == entry.Bond.CouponRate,"Conflicting offering match");
+        Assert(entry.Bond.Currency == evidence.GetProperty("Currency").GetString() && entry.Bond.Denomination == evidence.GetProperty("FaceValue").GetInt32(),"Currency or denomination mismatch");
+        Assert(terms.MinimumInvestment == evidence.GetProperty("MinimumInvestment").GetDecimal() && terms.TotalAmount == evidence.GetProperty("TotalAmount").GetDecimal(),"Offering amount lost");
+        Assert(terms.Provenance == "User-supplied table" && terms.ReceivedOn == "2026-12-02","Source provenance lost");
+        var smallPosition=new CalculationRequest(entry.Id,entry.Bond.IssueDate.AddDays(31),10000,1,10);
+        Assert(Calculator.Calculate(smallPosition).Error == null,"Offer minimum must not prohibit valuing an existing smaller position");
+        Assert(Calculator.Calculate(smallPosition with {Nominal=10001}).Error != null,"Unit face-value step was not enforced");
+    }
+    else
+    {
+        var confirmedUsd = new[] { "CEPM", "EGE ITABO", "ENADOM", "HAINA INVESTMENT", "REMIX" }.Contains(entry.Issuer);
+        var unknownCurrency = new[] { "FID BONA CAPITAL", "FID. LARIMAR", "GlobalLink", "RD VIAL", "TIDOM" }.Contains(entry.Issuer);
+        var expectedCurrency = entry.Issuer == "Hacienda" ? (entry.Bond.Alias.Contains("MHUS", StringComparison.OrdinalIgnoreCase) ? "USD" : "DOP") : confirmedUsd ? "USD" : unknownCurrency ? null : "DOP";
+        if(verifiedCurrencies.TryGetValue(entry.Bond.ISIN,out var verifiedCurrency)) {
+            expectedCurrency=verifiedCurrency.GetProperty("Currency").GetString();
+            Assert(entry.Issuer == verifiedCurrency.GetProperty("Issuer").GetString(),"Verified issuer mismatch");
+            if(verifiedCurrency.GetProperty("RequiresPrincipalSchedule").GetBoolean()) Assert(entry.UnsupportedReason?.Contains("amortizaciones") == true,"Unsupported principal schedule was enabled");
+        }
+        Assert(entry.Bond.Currency == expectedCurrency && entry.Bond.Denomination == 1,"Currency mapping or unspecified denomination changed");
+    }
 }
-Console.WriteLine("PASS all 235 source records preserved, including duplicate ISINs and missing currency");
+Assert(Utility.Catalog.Count(c=>c.Bond.Currency == "DOP") == 193 && Utility.Catalog.Count(c=>c.Bond.Currency == "USD") == 24 && Utility.Catalog.Count(c=>c.Bond.Currency == null) == 18,"Expected 193 DOP, 24 USD and 18 unspecified currencies");
+Console.WriteLine("PASS 235 source records and 19 supplied offering matches; currency, face value, minimum investment and provenance checked");
 using var references = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(AppContext.BaseDirectory,"Fixtures/bcrd-reference.json")));
 var verified=0;
 foreach(var reference in references.RootElement.EnumerateArray())
@@ -134,5 +164,5 @@ foreach(var culture in new[]{"en-US","es-DO"})
         var lastCoupon=Calculator.Calculate(request with {Settlement=entry.Bond.MaturityDate.AddDays(-1)});
         Assert(lastCoupon.Error == null && double.IsFinite(lastCoupon.Result.PrecioLimpio),$"Final coupon failed: {entry.Id}");
     }
-    Console.WriteLine($"PASS 224 eligible regular catalog records, all modes and final-coupon cases ({culture}); eleven blocked");
+    Console.WriteLine($"PASS 221 eligible regular catalog records, all modes and final-coupon cases ({culture}); fourteen blocked");
 }
