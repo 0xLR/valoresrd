@@ -150,3 +150,7 @@ section { scroll-margin-top: 24px; }
 #ResultsTable th { text-align: left; padding: 9px 0; border-top: 1px solid #e9ece9; font-size: 11px; }
 .form-status.success { color: var(--green); }
 @media (max-width: 540px) { #ResultsTable th { font-size: 10px; } }
+
+.offering-summary { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 14px; font-size: 11px; }
+.offering-summary .bond-facts { grid-template-columns: 1fr 1fr; margin-top: 14px; padding-top: 0; border: 0; }
+.offering-summary .bond-facts dd, .offering-summary .bond-facts div:first-child dd { font-size: 11px; color: var(--ink); font-weight: 400; letter-spacing: normal; line-height: 1.5; white-space: normal; overflow-wrap: anywhere; }

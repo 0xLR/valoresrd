@@ -24,7 +24,7 @@ function clearResults() {
 }
 
 function selectBond() {
-  const { bond, issuer, methodology, unsupportedReason } = selectedEntry();
+  const { bond, issuer, methodology, unsupportedReason, offeringTerms, currencySourceUrl } = selectedEntry();
   const nominal = $('valorNominalInput');
   nominal.min = nominal.step = bond.denomination;
   nominal.value = Math.ceil(Math.max(Number(nominal.value) || 100000, bond.denomination) / bond.denomination) * bond.denomination;
@@ -38,15 +38,26 @@ function selectBond() {
   if (settlement.value < settlement.min) settlement.value = settlement.min;
   if (settlement.value > settlement.max) settlement.value = settlement.max;
   $('nominalCurrency').textContent = bond.currency || 'u.m.';
-  $('nominalHelp').textContent = methodology
-    ? 'Importe en unidades monetarias. La fuente no informa denominación mínima.'
+  $('nominalHelp').textContent = offeringTerms
+    ? `Valor unitario: ${number(bond.denomination, 0)} ${bond.currency}. Mínimo de la oferta: ${number(offeringTerms.minimumInvestment, 0)} ${bond.currency} (referencia, no límite de valoración).`
+    : methodology
+    ? `Importe en ${bond.currency || 'unidades monetarias'}. La fuente no informa denominación mínima.`
     : `Mínimo ${number(bond.denomination, 0)} ${bond.currency}, en múltiplos de ${number(bond.denomination, 0)}.`;
   $('dateHelp').textContent = `Del ${date(settlement.min)} al ${date(settlement.max)}.`;
   $('bondIssuer').textContent = issuer;
   $('bondCurrency').textContent = bond.currency || 'Moneda no informada';
   $('bondHeading').textContent = bond.alias;
   $('bondDescription').textContent = `${methodology || bond.type} · ISIN ${bond.isin}`;
-  $('bondNotice').textContent = unsupportedReason || 'La fuente no informa moneda, denominación ni amortizaciones. Se suponen cupón constante y capital íntegro al vencimiento.';
+  $('bondNotice').textContent = unsupportedReason || (offeringTerms
+    ? `Moneda y datos de oferta según la tabla facilitada. ${offeringTerms.rateType === 'TASA FIJA' ? 'Tasa fija. ' : ''}No se aportó un calendario de amortizaciones: se supone capital íntegro al vencimiento.`
+    : `${bond.currency ? `Moneda ${bond.currency} según ${currencySourceUrl ? 'documentación consultada' : 'confirmación facilitada'}. El catálogo no incluye denominación ni calendario de amortizaciones.` : 'La fuente no informa moneda, denominación ni amortizaciones.'} Se suponen cupón constante y capital íntegro al vencimiento.`);
+  $('offeringSummary').hidden = !offeringTerms;
+  if (offeringTerms) {
+    $('offeringName').textContent = offeringTerms.emissionName;
+    $('offeringMinimum').textContent = `${number(offeringTerms.minimumInvestment)} ${bond.currency}`;
+    $('offeringAudience').textContent = offeringTerms.audience;
+    $('offeringTotal').textContent = `${number(offeringTerms.totalAmount)} ${bond.currency}`;
+  }
   $('calcularButton').disabled = Boolean(unsupportedReason);
   $('bondCoupon').textContent = `${number(bond.couponRate, 3).replace(/0+$/, '').replace(/[.,]$/, '')}%`;
   $('bondIssue').textContent = date(bond.issueDate);
